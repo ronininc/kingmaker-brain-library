@@ -1,0 +1,115 @@
+{
+  "schema": "ronin.brain.restore-inventory/1",
+  "purpose": "Reconstruct verified public upstream checkouts used by Kingmaker for Solomon. Paths are relative to knowledge/sources.",
+  "scope": "Only checked-out trees matching independently resolved public upstream commits and tree IDs. This is not a full knowledge snapshot. Runtime state, credentials, models and CRM backups are excluded.",
+  "sourceCheckouts": [
+    {
+      "path": "classics/perseus-classics/greek/canonical-greekLit",
+      "origin": "https://github.com/PerseusDL/canonical-greekLit",
+      "commit": "dacb04909e43dc47738828d33cc3d2b0635bc54c",
+      "tree": "77d02b0853cf5062ca66cf2f756e9d2bd0258484"
+    },
+    {
+      "path": "classics/perseus-classics/latin/canonical-latinLit",
+      "origin": "https://github.com/PerseusDL/canonical-latinLit",
+      "commit": "192fef80a2fd785a389e6584ca2315fd1f80a94e",
+      "tree": "5edb14cb52413ece6368c37cab6cc1e058b59029"
+    },
+    {
+      "path": "design/design-standards/uswds/uswds",
+      "origin": "https://github.com/uswds/uswds",
+      "commit": "029d6d792241b3b4107a630590a27ee951a152b5",
+      "tree": "e9405a6b3b4d77b920a9d68d20244d34eb200077"
+    },
+    {
+      "path": "design/design-standards/wcag/wcag",
+      "origin": "https://github.com/w3c/wcag",
+      "commit": "c9ea04d4f3702e92249997c11fd678777f9c03ae",
+      "tree": "aa78c97c9bef91d621b44b5339de85b90b8e2140"
+    },
+    {
+      "path": "engine-codegen/eng-practice/12factor/12factor",
+      "origin": "https://github.com/heroku/12factor",
+      "commit": "1385d2c80bac38c25647651f6f5ec769561828dc",
+      "tree": "7dee0c2913c4bef99c01e230bba1db04c4565bec"
+    },
+    {
+      "path": "engine-codegen/eng-practice/google-eng-practices/eng-practices",
+      "origin": "https://github.com/google/eng-practices",
+      "commit": "3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c",
+      "tree": "0a0db1c604dee9c30229392c090e281ca0b83e0f"
+    },
+    {
+      "path": "engine-codegen/eng-practice/owasp-cheatsheets/CheatSheetSeries",
+      "origin": "https://github.com/OWASP/CheatSheetSeries",
+      "commit": "ca7f2af5e2f963ac97abc9d3f41b140c2f3f2f07",
+      "tree": "f8426821cd6bc6e0a6387b3eb3fecea7c5f6c9e6"
+    },
+    {
+      "path": "engine-titan/render-craft/gltf/glTF",
+      "origin": "https://github.com/KhronosGroup/glTF",
+      "commit": "5961f897c1cfe51b8e270b2e905d529e2c6127d4",
+      "tree": "43dae252061e0907636aa1ea7cc3659782d49230"
+    },
+    {
+      "path": "engine-titan/render-craft/godot-docs/godot-docs",
+      "origin": "https://github.com/godotengine/godot-docs",
+      "commit": "2c6cc131ac13f14443e052ccc91393986f37ae26",
+      "tree": "a6c4e24426bcaccda66568f430552e1f50507605"
+    },
+    {
+      "path": "game-design/game-systems-docs/godot-docs/godot-docs",
+      "origin": "https://github.com/godotengine/godot-docs",
+      "commit": "2c6cc131ac13f14443e052ccc91393986f37ae26",
+      "tree": "a6c4e24426bcaccda66568f430552e1f50507605"
+    },
+    {
+      "path": "history/frus-diplomacy/frus/frus",
+      "origin": "https://github.com/HistoryAtState/frus",
+      "commit": "216cdb7649a8e29504377d4f2858351dc46331a8",
+      "tree": "4541958a53228dbc67f178436244572f6502a45c"
+    },
+    {
+      "path": "philosophy/first1kgreek/first1kgreek/First1KGreek",
+      "origin": "https://github.com/OpenGreekAndLatin/First1KGreek",
+      "commit": "ed91552c52530c8f5a3ddf2dd767e899372a804c",
+      "tree": "317eda31d0e325495f436db2b2247e71191871aa"
+    },
+    {
+      "path": "realtime-graphics/graphics-specs/gpuweb/gpuweb",
+      "origin": "https://github.com/gpuweb/gpuweb",
+      "commit": "10be35c70d7bfc37e0557f2d0e38ec42742aba63",
+      "tree": "3f086dcd07425515096ef469d6a2b76e3024ee81"
+    },
+    {
+      "path": "realtime-graphics/graphics-specs/vulkan-docs/Vulkan-Docs",
+      "origin": "https://github.com/KhronosGroup/Vulkan-Docs",
+      "commit": "f7de774cace1509af0f10b8d859c973b5354ff62",
+      "tree": "1afa6bb1e6d2ee82c6416bee177d22b402cb139c"
+    },
+    {
+      "path": "religion/scripture-core/oshb/morphhb",
+      "origin": "https://github.com/openscriptures/morphhb",
+      "commit": "db6c5c9b46b8f39346f10915ddb1a70dcd429901",
+      "tree": "3805071fa65307caab13bb278068c7d221c3355a"
+    },
+    {
+      "path": "religion/scripture-core/stepbible/STEPBible-Data",
+      "origin": "https://github.com/STEPBible/STEPBible-Data",
+      "commit": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+      "tree": "4ecc866127e6d5cfd9ff2d531d2bc23ffa11a642"
+    },
+    {
+      "path": "religion/scripture-core/suttacentral/bilara-data",
+      "origin": "https://github.com/suttacentral/bilara-data",
+      "commit": "baa73bb5dae8a99d71073a3f7370bfd22de633e2",
+      "tree": "8a39504329a9a862d3d186e9815d8862aa775337"
+    },
+    {
+      "path": "software/spec-standards/cpython/cpython",
+      "origin": "https://github.com/python/cpython",
+      "commit": "60eca2df18fcd47d71ab136e460efabbc2f4a044",
+      "tree": "31ced95391a7fad0e7e31ab7bd45ef26a13a303e"
+    }
+  ]
+}
