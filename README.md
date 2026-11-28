@@ -1,6 +1,6 @@
 # Kingmaker Brain Library
 
-The Kingmaker Brain Library is paid proprietary software of Ronin Inc. All rights reserved. Access or possession of this repository does not grant a license: use requires an active paid entitlement or a separate written license agreement with Ronin Inc. See [LICENSE](LICENSE). Third-party models, weights, and applications retain their own licenses as listed in [NOTICE.md](NOTICE.md).
+The Kingmaker Brain Library is licensed under the PolyForm Noncommercial License 1.0.0. Noncommercial use is permitted under that license; commercial use requires a separate written agreement with Ronin Inc. See [LICENSE](LICENSE). Third-party models, weights, and applications retain their own licenses as listed in [NOTICE.md](NOTICE.md).
 
 The local models [Kingmaker](https://github.com/ronininc/Kingmaker) suggests for every Apple-silicon Mac, the
 benchmarks behind each pick, and the weights. Abliterated and uncensored builds are preferred wherever one measured
