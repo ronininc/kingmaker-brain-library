@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/brain-library-header.jpg" alt="Kingmaker Brain Library" width="640"></p>
+
 # Kingmaker Brain Library
 
 The Kingmaker Brain Library is licensed under the PolyForm Noncommercial License 1.0.0. Noncommercial use is permitted under that license; commercial use requires a separate written agreement with Ronin Inc. See [LICENSE](LICENSE). Third-party models, weights, and applications retain their own licenses as listed in [NOTICE.md](NOTICE.md).
