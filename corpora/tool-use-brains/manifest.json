@@ -1,0 +1,29 @@
+{
+  "corpus": "tool-use-brains",
+  "created": "2026-10-20T06:31:35.393Z",
+  "seed": 42,
+  "evalFraction": 0.1,
+  "sources": [
+    {
+      "type": "dataset",
+      "id": "triage-b5d5bee739f4c2c0",
+      "hfId": "glaiveai/glaive-function-calling-v2",
+      "license": "apache-2.0",
+      "licenseClass": "clear",
+      "rows": 112960
+    }
+  ],
+  "licenses": [
+    "apache-2.0"
+  ],
+  "counts": {
+    "input": 112960,
+    "deduped": 103915,
+    "droppedDuplicates": 9045
+  },
+  "splitCounts": {
+    "train": 93527,
+    "eval": 10388
+  },
+  "solomonSafe": true
+}

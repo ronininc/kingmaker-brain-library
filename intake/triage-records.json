@@ -1,0 +1,46 @@
+[
+  {
+    "id": "triage-b5d5bee739f4c2c0",
+    "hfId": "glaiveai/glaive-function-calling-v2",
+    "revision": "e7f4b6456019f5d8bcb991ef0dd67d8ff23221ac",
+    "files": [
+      {
+        "path": ".gitattributes",
+        "size": 2375,
+        "sha256": "bb040c23a41ceff107aeff72c52548ac1e835a12716fa2ddbde9e7091028acb7"
+      },
+      {
+        "path": "README.md",
+        "size": 106,
+        "sha256": "39c78f1f56b86fcd159cadeb8feda8a9333db6ef5ca0ce6830731ac3c666838e"
+      },
+      {
+        "path": "glaive-function-calling-v2.json",
+        "size": 271190065,
+        "sha256": "e9b5d671812b5ca2fbd7b625a37d5c99a19576c37252cdc806defe256aea6dad"
+      }
+    ],
+    "contentSha256": "dc349eb905422aad2164dd5c2cb3248120888b623037c0b87c0cbf4e6e9471d1",
+    "license": "apache-2.0",
+    "licenseClass": "clear",
+    "rowCount": 112960,
+    "schema": [
+      "system",
+      "chat"
+    ],
+    "triagedAt": "2026-10-20T06:31:05.358Z"
+  },
+  {
+    "id": "triage-xlam-metadata-only",
+    "hfId": "Salesforce/xlam-function-calling-60k",
+    "revision": "26d14ebfe18b1f7b524bd39b404b50af5dc97866",
+    "files": [],
+    "contentSha256": null,
+    "license": "cc-by-4.0",
+    "licenseClass": "unknown",
+    "rowCount": null,
+    "schema": [],
+    "triagedAt": "2026-10-20T06:31:08.291Z",
+    "note": "Repo is gated on HF (401 unauthenticated, verified 2026-10-19). License is the dataset card claim only — no downloaded bytes to hash. Excluded from corpora until the gate is accepted and the download verifies."
+  }
+]
