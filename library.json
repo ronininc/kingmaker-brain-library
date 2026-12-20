@@ -2,7 +2,7 @@
  "schema": "kingmaker.brain-library/1",
  "repo": "ronininc/kingmaker-brain-library",
  "license": "LicenseRef-Ronin-Paid",
- "updatedAt": "2026-11-08T01:35:26.000Z",
+ "updatedAt": "2026-12-20T09:14:42.000Z",
  "source": "ronininc/Kingmaker sol-ghost 989be97",
  "devices": [
   {
@@ -484,7 +484,8 @@
     "writer": "hf.co/mradermacher/Huihui-granite-4.1-3b-abliterated-i1-GGUF:i1-Q4_K_M",
     "coder": "huihui_ai/qwen2.5-coder-abliterate:1.5b",
     "vision": "huihui_ai/qwen3.5-abliterated:2b",
-    "reasoning": "hf.co/mradermacher/Huihui-granite-4.1-3b-abliterated-i1-GGUF:i1-Q4_K_M"
+    "reasoning": "hf.co/mradermacher/Huihui-granite-4.1-3b-abliterated-i1-GGUF:i1-Q4_K_M",
+    "scanner": "zefancai/open-jev-2b:merged-abliterated"
    },
    "maxResidentGb": 3.3,
    "context": 4096,
@@ -508,7 +509,8 @@
     "writer": "huihui_ai/qwen3-abliterated:8b",
     "coder": "huihui_ai/qwen2.5-coder-abliterate:7b",
     "vision": "huihui_ai/qwen3.5-abliterated:4b",
-    "reasoning": "huihui_ai/qwen3-abliterated:8b"
+    "reasoning": "huihui_ai/qwen3-abliterated:8b",
+    "scanner": "zefancai/open-jev-2b:merged-abliterated"
    },
    "maxResidentGb": 7.5,
    "context": 8192,
@@ -531,7 +533,8 @@
     "writer": "huihui_ai/qwen3-abliterated:8b",
     "coder": "huihui_ai/qwen2.5-coder-abliterate:7b",
     "vision": "huihui_ai/qwen3.5-abliterated:4b",
-    "reasoning": "hf.co/TrevorJS/gemma-4-12B-it-uncensored-GGUF:Q4_K_M"
+    "reasoning": "hf.co/TrevorJS/gemma-4-12B-it-uncensored-GGUF:Q4_K_M",
+    "scanner": "zefancai/open-jev-2b:merged-abliterated"
    },
    "maxResidentGb": 8.5,
    "context": 8192,
@@ -554,7 +557,8 @@
     "writer": "hf.co/mradermacher/Qwen3.8-9B-heretic-uncensored-i1-GGUF:i1-Q4_K_M",
     "coder": "hf.co/mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M",
     "vision": "huihui_ai/qwen3.5-abliterated:4b",
-    "reasoning": "hf.co/mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS"
+    "reasoning": "hf.co/mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS",
+    "scanner": "zefancai/open-jev-2b:merged-abliterated"
    },
    "maxResidentGb": 18,
    "context": 32768,
@@ -575,7 +579,8 @@
     "writer": "hf.co/mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS",
     "coder": "hf.co/mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M",
     "vision": "huihui_ai/qwen3.5-abliterated:4b",
-    "reasoning": "hf.co/mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS"
+    "reasoning": "hf.co/mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS",
+    "scanner": "zefancai/open-jev-2b:merged-abliterated"
    },
    "maxResidentGb": 26,
    "context": 32768,
@@ -596,7 +601,8 @@
     "writer": "hf.co/mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS",
     "coder": "hf.co/mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M",
     "vision": "gemma4:e4b",
-    "reasoning": "hf.co/mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS"
+    "reasoning": "hf.co/mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS",
+    "scanner": "zefancai/open-jev-2b:merged-abliterated"
    },
    "maxResidentGb": 40,
    "context": 65536,
@@ -1515,6 +1521,86 @@
       "sha256": "bc7537008405c9216430f3a6de8bf22356bde18b04206da35b56cb80dcb3c150"
      }
     ]
+   }
+  },
+  {
+   "tag": "zefancai/open-jev-2b:merged-abliterated",
+   "slug": "zefancai-open-jev-2b-merged-abliterated",
+   "from": "ZefanCai/Open-Jev-2B adapter package merged into huihui-ai/Huihui-Qwen3.5-2B-abliterated @ b2e291a65f29a9b148981fa5299caea5d35bd4c8 (abliterated merge build 2026-12-20)",
+   "base": "huihui-ai/Huihui-Qwen3.5-2B-abliterated",
+   "license": "apache-2.0",
+   "kind": "merged-model",
+   "redistributable": true,
+   "note": "STACK COMPOSITION (owner specification 2026-12-20): (1) BASE \u2014 huihui-ai/Huihui-Qwen3.5-2B-abliterated @ b2e291a65f29a9b148981fa5299caea5d35bd4c8, the ABLITERATED Qwen3.5-2B build (base weights sha256 568f9529262f887d\u2026, pin-verified at fetch, receipts in jev-abliterated-build-2026-12-20); (2) OPEN JEV ON TOP \u2014 the ZefanCai/Open-Jev-2B rank-8 LoRA merged once into that base (W' = W + 2.0\u00b7(B@A), fp32 \u2192 bf16) as a canonical checkpoint, then emitted per target; Open Jev sitting on top of the Qwen base is what keeps the stack fast; (3) KEV ORCHESTRATION LAYER \u2014 the stack serves under Ronin's personal KEV build, the orchestration fine-tuning layer for OpenJev (owner definition 2026-12-14), recorded as a layer reference in package.stack / package.serving \u2014 KEV is a tuning/method layer on the private engine side, NOT a weights artifact, and this entry carries no KEV weights. SCANNER BATTERY (owner designation 2026-12-20): the default pick for the scanner role on every class \u2014 Open Jev is the fast decision/scoring layer that powers Scripture Armor's scanners, registered as the scanner battery, not as a chat brain. SUPERSEDES the stock-base merged entry zefancai/open-jev-2b:merged (housing build 2026-11-14; base Qwen/Qwen3.5-2B @ 15852e8c16360a2fea060d615a32b45270f8a8fc; GGUF sha256 3fd8cc381e77cb\u2026), whose history is preserved in REGISTRATION-NOTES.md. The fp32 scalar decision head is a separate artifact whose wiring rides every target identically.",
+   "capabilities": [
+    "scoring"
+   ],
+   "picks": [
+    {
+     "class": 8,
+     "role": "scanner"
+    },
+    {
+     "class": 16,
+     "role": "scanner"
+    },
+    {
+     "class": 24,
+     "role": "scanner"
+    },
+    {
+     "class": 32,
+     "role": "scanner"
+    },
+    {
+     "class": 48,
+     "role": "scanner"
+    },
+    {
+     "class": 64,
+     "role": "scanner"
+    }
+   ],
+   "status": "pick",
+   "bench": [],
+   "weights": {
+    "tag": "zefancai/open-jev-2b:merged-abliterated",
+    "release": "model-zefancai-open-jev-2b-merged-abliterated",
+    "gguf": "zefancai-open-jev-2b-merged-abliterated.gguf",
+    "sha256": "6245cd3cc2acc1a1fc17a83ed3437838de5511b284e0c769c5924a1dc868bd7f",
+    "size": 1322975776,
+    "license": "apache-2.0",
+    "from": "ZefanCai/Open-Jev-2B adapter package merged into huihui-ai/Huihui-Qwen3.5-2B-abliterated @ b2e291a65f29a9b148981fa5299caea5d35bd4c8 (abliterated merge build 2026-12-20)",
+    "base": "huihui-ai/Huihui-Qwen3.5-2B-abliterated",
+    "modelfile": "Modelfile",
+    "parts": [
+     {
+      "name": "zefancai-open-jev-2b-merged-abliterated.gguf.part-000",
+      "size": 1322975776,
+      "sha256": "6245cd3cc2acc1a1fc17a83ed3437838de5511b284e0c769c5924a1dc868bd7f"
+     }
+    ]
+   },
+   "package": {
+    "type": "merged-model+scalar-head",
+    "head": {
+     "file": "package/checkpoint/head.pt",
+     "shape": [
+      1,
+      2048
+     ],
+     "dtype": "float32",
+     "sha256": "3532cd576c58d5ad5bf17c3e9f2df4be8c70e08c07fa6bb7fa673dcd7b401f2a",
+     "portableForm": "head_w.npy + head_b.npy (float64), extraction verified byte-identical"
+    },
+    "temperature": 1.518796342858676,
+    "maxLength": 4096,
+    "serving": "Score = head(last-token final hidden state of the chat-templated candidate prompt) on ANY target; probabilities = softmax over candidate logits at the package temperature (noul: logits [0, s]). Behavioral parity vs the unmerged reference path is receipted per target in housing-manifest.json; the one flip (phish near-tie) is shared by all targets and disclosed there. STACK: this entry is the weights layer of the Jev stack \u2014 abliterated Qwen3.5-2B base with Open Jev merged on top (the on-top Jev layer is what keeps it fast). The stack serves UNDER Ronin's personal KEV build: KEV, the orchestration fine-tuning for OpenJev (owner definition 2026-12-14), is the layer that routes and tunes this scorer in the private engine; it is a method/tuning layer, not a weights artifact \u2014 no KEV weights exist in this entry or in the weights release.",
+    "stack": {
+     "base": "huihui-ai/Huihui-Qwen3.5-2B-abliterated @ b2e291a65f29a9b148981fa5299caea5d35bd4c8 (abliterated Qwen3.5-2B; weights sha256 568f9529262f887dfab700a2b7de1f9607bbf3d88a797748351ed6480fe3d24c)",
+     "mergedOnTop": "ZefanCai/Open-Jev-2B rank-8 LoRA, merged once (W' = W + 2.0*(B@A), fp32 -> bf16) \u2014 Open Jev on top of the Qwen base is what keeps the stack fast",
+     "orchestrationLayer": "KEV \u2014 Ronin's personal orchestration fine-tuning build for OpenJev (owner definition 2026-12-14). Layer reference only: KEV is a tuning/method layer served from the private engine side, NOT a weights artifact; no KEV weights are carried by this entry."
+    }
    }
   },
   {
@@ -2937,8 +3023,25 @@
    "sha256": "10ecedc4f5cf7ab94dda8defc7a5c9b087e8e8912339ec49047e956061bb877e",
    "root": "MoneyPrinterTurbo-0824212",
    "python": "3.11",
-   "install": ["uv", "python", "install", "3.11", "&&", "uv", "sync", "--frozen", "--python", "3.11"],
-   "use": { "command": "sh", "args": ["webui.sh"], "url": "http://127.0.0.1:8510" },
+   "install": [
+    "uv",
+    "python",
+    "install",
+    "3.11",
+    "&&",
+    "uv",
+    "sync",
+    "--frozen",
+    "--python",
+    "3.11"
+   ],
+   "use": {
+    "command": "sh",
+    "args": [
+     "webui.sh"
+    ],
+    "url": "http://127.0.0.1:8510"
+   },
    "credentials": "Provider credentials are optional and stay in the application config; Kingmaker never bundles them."
   }
  ],
