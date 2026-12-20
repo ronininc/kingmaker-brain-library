@@ -4,6 +4,8 @@
 
 The Kingmaker Brain Library is licensed under the PolyForm Noncommercial License 1.0.0. Noncommercial use is permitted under that license; commercial use requires a separate written agreement with Ronin Inc. See [LICENSE](LICENSE). Third-party models, weights, and applications retain their own licenses as listed in [NOTICE.md](NOTICE.md).
 
+AI training and crawling by automated agents is excluded — see AI-EXCLUSION.md.
+
 The local models [Kingmaker](https://github.com/ronininc/Kingmaker) suggests for every Apple-silicon Mac, the
 benchmarks behind each pick, and the weights. Abliterated and uncensored builds are preferred wherever one measured
 well. Machine-readable: [`library.json`](library.json) (schema: [`schema/library.schema.json`](schema/library.schema.json)).
