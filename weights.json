@@ -192,5 +192,23 @@
     "sha256": "5daed68ba29b005d3081c05b18fa97bcb507fcf2aa2adc4c5a7535cb9a6b98cb"
    }
   ]
+ },
+ "zefancai/open-jev-2b:merged-abliterated": {
+  "tag": "zefancai/open-jev-2b:merged-abliterated",
+  "release": "model-zefancai-open-jev-2b-merged-abliterated",
+  "gguf": "zefancai-open-jev-2b-merged-abliterated.gguf",
+  "sha256": "6245cd3cc2acc1a1fc17a83ed3437838de5511b284e0c769c5924a1dc868bd7f",
+  "size": 1322975776,
+  "license": "apache-2.0",
+  "from": "ZefanCai/Open-Jev-2B adapter package merged into huihui-ai/Huihui-Qwen3.5-2B-abliterated @ b2e291a65f29a9b148981fa5299caea5d35bd4c8 (abliterated merge build 2026-12-20)",
+  "base": "huihui-ai/Huihui-Qwen3.5-2B-abliterated",
+  "modelfile": "Modelfile",
+  "parts": [
+   {
+    "name": "zefancai-open-jev-2b-merged-abliterated.gguf.part-000",
+    "size": 1322975776,
+    "sha256": "6245cd3cc2acc1a1fc17a83ed3437838de5511b284e0c769c5924a1dc868bd7f"
+   }
+  ]
  }
 }
