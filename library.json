@@ -3004,6 +3004,63 @@
     "https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated",
     "https://huggingbay.xyz"
    ]
+  },
+  {
+   "tag": "Mistral 5 Nano Preview",
+   "kind": "stock",
+   "license": "mistral-5-ecosystem-open-weight-license",
+   "base": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "from": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "gguf": "ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF",
+   "params": "95.2B total, 6.7B active per token (MoE)",
+   "context": "1M advertised; not verified on Apple silicon",
+   "forRamGb": [
+    96
+   ],
+   "files": [
+    {
+     "quant": "MXFP4 text GGUF",
+     "gb": 53.4
+    },
+    {
+     "quant": "Q2_K text GGUF",
+     "gb": 44.2
+    }
+   ],
+   "runtime": "Recent llama.cpp with NemoChonk support, or Mistral-hosted mistral-5-nano API; no Kingmaker runtime proof.",
+   "note": "Upstream public preview, December 17, 2026. Discovery only; plausible 96 GB Apple-silicon test at modest context with adequate disk and runtime headroom. Not downloaded, benchmarked, or admitted as a local pick.",
+   "slug": "mistral-5-nano-preview",
+   "status": "option",
+   "basis": "estimate",
+   "redistributable": false,
+   "weights": null,
+   "links": [
+    "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+    "https://huggingface.co/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF/tree/main",
+    "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+   ]
+  },
+  {
+   "tag": "Mistral 5 Flash Preview",
+   "kind": "stock",
+   "license": "mistral-5-ecosystem-open-weight-license",
+   "base": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "from": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+   "params": "422.1B total, 24.1B active per token (MoE)",
+   "context": "1M advertised; not verified locally",
+   "forRamGb": [],
+   "files": [],
+   "runtime": "Mistral-hosted mistral-5-flash API or upstream-supported multi-GPU serving; no verified Apple-silicon runtime artifact selected.",
+   "note": "Upstream public preview, December 17, 2026. Discovery only, not a 96 GB Studio fit. No local quant or accelerator configuration claimed. No weights mirrored or benchmarked, no active pick.",
+   "slug": "mistral-5-flash-preview",
+   "status": "option",
+   "basis": "estimate",
+   "redistributable": false,
+   "weights": null,
+   "links": [
+    "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview"
+   ]
   }
  ],
  "applications": [
