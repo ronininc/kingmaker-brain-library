@@ -2,7 +2,7 @@
 
 # Kingmaker Brain Library
 
-The Kingmaker Brain Library is licensed under the PolyForm Noncommercial License 1.0.0. Noncommercial use is permitted under that license; commercial use requires a separate written agreement with Ronin Inc. See [LICENSE](LICENSE). Third-party models, weights, and applications retain their own licenses as listed in [NOTICE.md](NOTICE.md).
+The Kingmaker Brain Library is source-available. Individuals can use it for anything, on any hardware and with any agent, including to make and sell their own products. Companies need a paid written licence from Ronin Inc. See [LICENSE](LICENSE). Third-party models, weights, and applications retain their own licenses as listed in [NOTICE.md](NOTICE.md).
 
 AI training and crawling by automated agents is excluded — see AI-EXCLUSION.md.
 
