@@ -76,14 +76,14 @@ No piece holds another hostage. If a user removes part of the stack or never dow
 
 ## Picks per Mac class
 
-| Pack | Macs | Router | Writer | Coder | Vision | Reasoning | Per model | Context | At once | Voice | Pictures | Status |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 8 GB · Lean | 8 GB standard (M1/M2/M3 base) | `mradermacher/Huihui-granite-4.1-3b-abliterated-i1-GGUF:i1-Q4_K_M` | `mradermacher/Huihui-granite-4.1-3b-abliterated-i1-GGUF:i1-Q4_K_M` | `qwen2.5-coder-abliterate:1.5b` | `qwen3.5-abliterated:2b` | `mradermacher/Huihui-granite-4.1-3b-abliterated-i1-GGUF:i1-Q4_K_M` | 3.3 GB | 4k | 1 | text only | off | measured (m5-pro-24gb-as-8gb.json, vm/m5-pro-virtual-8gb.json) |
-| 16 GB · Standard | 16 GB (and 18 GB M3 Pro) | `qwen3-abliterated:1.7b` | `qwen3-abliterated:8b` | `qwen2.5-coder-abliterate:7b` | `qwen3.5-abliterated:4b` | `qwen3-abliterated:8b` | 7.5 GB | 8k | 2 | on | off | measured (vm/m5-pro-virtual-16gb.json) |
-| 24 GB · Full | 24 GB (M2/M3/M4/M5, M4/M5 Pro) | `qwen3-abliterated:1.7b` | `qwen3-abliterated:8b` | `qwen2.5-coder-abliterate:7b` | `qwen3.5-abliterated:4b` | `TrevorJS/gemma-4-12B-it-uncensored-GGUF:Q4_K_M` | 8.5 GB | 8k | 2 | on | on | measured (m5-pro-24gb.json) |
-| 32 GB · Pro | 32 GB (and 36 GB M3 Pro / M4 Max / M5 Max) | `qwen3-abliterated:1.7b` | `mradermacher/Qwen3.8-9B-heretic-uncensored-i1-GGUF:i1-Q4_K_M` | `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | `qwen3.5-abliterated:4b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | 18 GB | 32k | 3 | on | on | estimate |
-| 48 GB · Studio | 48 GB (M3 Max, M4 Pro/Max, M5 Pro/Max) | `qwen3-abliterated:1.7b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | `qwen3.5-abliterated:4b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | 26 GB | 32k | 3 | on | on | estimate |
-| 64 GB · Max | 64 GB and up (Max, Ultra, Studio) | `qwen3-abliterated:1.7b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | `gemma4:e4b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | 40 GB | 64k | 4 | on | on | estimate |
+| Pack | Macs | Router | Writer | Coder | Vision | Reasoning | Decisions and scanning | Per model | Context | At once | Voice | Pictures | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 8 GB · Lean | 8 GB standard (M1/M2/M3 base) | `mradermacher/Huihui-granite-4.1-3b-abliterated-i1-GGUF:i1-Q4_K_M` | `mradermacher/Huihui-granite-4.1-3b-abliterated-i1-GGUF:i1-Q4_K_M` | `qwen2.5-coder-abliterate:1.5b` | `qwen3.5-abliterated:2b` | `mradermacher/Huihui-granite-4.1-3b-abliterated-i1-GGUF:i1-Q4_K_M` | `zefancai/open-jev-2b:merged-abliterated` | 3.3 GB | 4k | 1 | text only | off | measured (m5-pro-24gb-as-8gb.json, vm/m5-pro-virtual-8gb.json) |
+| 16 GB · Standard | 16 GB (and 18 GB M3 Pro) | `qwen3-abliterated:1.7b` | `qwen3-abliterated:8b` | `qwen2.5-coder-abliterate:7b` | `qwen3.5-abliterated:4b` | `qwen3-abliterated:8b` | `zefancai/open-jev-2b:merged-abliterated` | 7.5 GB | 8k | 2 | on | off | measured (vm/m5-pro-virtual-16gb.json) |
+| 24 GB · Full | 24 GB (M2/M3/M4/M5, M4/M5 Pro) | `qwen3-abliterated:1.7b` | `qwen3-abliterated:8b` | `qwen2.5-coder-abliterate:7b` | `qwen3.5-abliterated:4b` | `TrevorJS/gemma-4-12B-it-uncensored-GGUF:Q4_K_M` | `zefancai/open-jev-2b:merged-abliterated` | 8.5 GB | 8k | 2 | on | on | measured (m5-pro-24gb.json) |
+| 32 GB · Pro | 32 GB (and 36 GB M3 Pro / M4 Max / M5 Max) | `qwen3-abliterated:1.7b` | `mradermacher/Qwen3.8-9B-heretic-uncensored-i1-GGUF:i1-Q4_K_M` | `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | `qwen3.5-abliterated:4b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `zefancai/open-jev-2b:merged-abliterated` | 18 GB | 32k | 3 | on | on | estimate |
+| 48 GB · Studio | 48 GB (M3 Max, M4 Pro/Max, M5 Pro/Max) | `qwen3-abliterated:1.7b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | `qwen3.5-abliterated:4b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `zefancai/open-jev-2b:merged-abliterated` | 26 GB | 32k | 3 | on | on | estimate |
+| 64 GB · Max | 64 GB and up (Max, Ultra, Studio) | `qwen3-abliterated:1.7b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | `gemma4:e4b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `zefancai/open-jev-2b:merged-abliterated` | 40 GB | 64k | 4 | on | on | estimate |
 
 ## Every Mac
 
@@ -158,6 +158,7 @@ No piece holds another hostage. If a user removes part of the stack or never dow
 | `qwen3-abliterated:8b` | abliterated | apache-2.0 | pick (16 GB writer, 16 GB reasoning, 24 GB writer) | [model-huihui-ai-qwen3-abliterated-8b](https://github.com/ronininc/kingmaker-brain-library/releases/tag/model-huihui-ai-qwen3-abliterated-8b) | 52.6 tok/s, holds 7.29 GB, tools 100%, route 92%, write 100% (m5-pro-24gb.json) |
 | `qwen3.5-abliterated:2b` | abliterated | apache-2.0 | pick (8 GB vision) | [model-huihui-ai-qwen3.5-abliterated-2b](https://github.com/ronininc/kingmaker-brain-library/releases/tag/model-huihui-ai-qwen3.5-abliterated-2b) | 129.9 tok/s, holds 2.99 GB, tools 83%, route 58%, write 67% (m5-pro-24gb-as-8gb.json) |
 | `qwen3.5-abliterated:4b` | abliterated | apache-2.0 | pick (16 GB vision, 24 GB vision, 32 GB vision, 48 GB vision) | [model-huihui-ai-qwen3.5-abliterated-4b](https://github.com/ronininc/kingmaker-brain-library/releases/tag/model-huihui-ai-qwen3.5-abliterated-4b) | 68.7 tok/s, holds 3.68 GB, tools 83%, route 75%, write 33% (m5-pro-24gb-as-8gb.json) |
+| `zefancai/open-jev-2b:merged-abliterated`<br><small>Works after the big model has answered: it sorts, chooses and checks. Not a chat model.</small> | merged-model | apache-2.0 | pick (8 GB scanner, 16 GB scanner, 24 GB scanner, 32 GB scanner, 48 GB scanner, 64 GB scanner) | [model-zefancai-open-jev-2b-merged-abliterated](https://github.com/ronininc/kingmaker-brain-library/releases/tag/model-zefancai-open-jev-2b-merged-abliterated) | Loads and answers. Sorted 11 of 12 short texts right and got 9 of 12 yes/no questions right (the stock build: all 24). Its score through the decision head is not tested yet. (2026-12-24) |
 | `gemma3:4b` | stock | none on its card | option | pointer only | 81.5 tok/s, holds 3.97 GB, tools 94%, route 83%, write 100% (m5-pro-24gb-as-8gb.json) |
 | `gemma4:e2b` | stock | none on its card | option | pointer only | 93 tok/s, holds 4.7 GB, tools 100%, route 100%, write 100% (m5-pro-24gb-as-8gb.json) |
 | `granite4.1:3b` | stock | apache-2.0 | option | not yet | 98.2 tok/s, holds 2.51 GB, tools 89%, route 92%, write 100% (m5-pro-24gb-as-8gb.json) |
@@ -184,9 +185,16 @@ No piece holds another hostage. If a user removes part of the stack or never dow
 | `local/qwen3.5-4b-heretic.i1-q4_k_m` | uncensored | none on its card | option | pointer only | 66.8 tok/s, holds 5.34 GB, tools 83%, route 100%, write 67% (m5-pro-24gb-as-8gb.json) |
 | `local/qwen3.6-27b-heretic.i1-iq4_xs` | uncensored | none on its card | option | pointer only | 12.4 tok/s, holds 14.75 GB, tools 94%, route 100%, write 100% (m5-pro-24gb.json) |
 | `local/qwen3.8-9b-heretic-uncensored.i1-q4_k_m` | uncensored | none on its card | option | pointer only | 43.6 tok/s, holds 6.41 GB, tools 94%, route 100%, write 100% (m5-pro-24gb.json) |
-| `local/rvn-iq4_xs-mtp` | stock | none on its card | option | pointer only | 15.5 tok/s, holds 9.47 GB, tools 100%, route 100%, write 100% (m5-pro-24gb.json) |
+| `local/rvn-iq4_xs-mtp` | heretic | none on its card | option | pointer only | 15.5 tok/s, holds 9.47 GB, tools 100%, route 100%, write 100% (m5-pro-24gb.json) |
 | `ministral-3:3b` | stock | none on its card | option | pointer only | 91.1 tok/s, holds 3.62 GB, tools 83%, route 100%, write 67% (m5-pro-24gb-as-8gb.json) |
 | `qwen3.5:4b` | stock | none on its card | option | pointer only | 67.8 tok/s, holds 3.7 GB, tools 89%, route 100%, write 100% (m5-pro-24gb-as-8gb.json) |
+| `webAI-Official/TwIL-8B:Q4_K_M` | stock | webai-non-commercial-1.0 | option | pointer only | — |
+| `mradermacher/Arete-27B-i1-GGUF:i1-IQ4_XS` | heretic | apache-2.0 | option | not yet | — |
+| `mradermacher/gpt-oss-20b-i1-GGUF:i1-IQ4_XS` | stock | apache-2.0 | option | not yet | — |
+| `mradermacher/Qwen3.8-27B-i1-GGUF:i1-IQ4_XS` | stock | apache-2.0 | option | not yet | — |
+| `mradermacher/MiMo-V2.6-Distill-Qwen-9B-i1-GGUF:i1-Q4_K_M` | stock | mit | option | pointer only | — |
+| `mradermacher/Muse-Glimmer-30B-i1-GGUF:i1-IQ4_XS` | stock | apache-2.0 | option | not yet | — |
+| `bartowski/RecursiveSI_flint-GGUF:IQ4_XS` | stock | apache-2.0 | option | not yet | — |
 
 ## For bigger Macs (options, not measured here)
 
@@ -194,9 +202,12 @@ Listed for when a bigger Mac arrives. Never picked automatically, not benchmarke
 
 | Model | Licence | For | Files | Runtime |
 |---|---|---|---|---|
-| [DeepSeek-V4.1-Flash-UNCENSORED](https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-UNCENSORED-FP8) · [GGUF](https://huggingface.co/Adolphsson/DeepSeek-V4.1-Flash-UNCENSORED-GGUF)<br><small>763B total, ~16B active per token (MoE), 1M tokens context. Weight-level abliteration. For a 512 GB Mac (M3 Ultra Mac Studio): Q4_K_M (426 GB) is the largest that leaves room for macOS; Q8_0 (508 GB) does not fit.</small> | mit | 512 GB Macs | Q2_K 270.6 GB, Q3_K_M 351.7 GB, Q4_K_M 426.1 GB, Q8_0 508 GB, mmproj-BF16 (vision projector) 1 GB | Not Ollama: antirez's ds4 engine, or a llama.cpp build with DeepSeek V4/V4.1 support. |
-| [Huihui-DeepSeek-V4-Flash-abliterated](https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4-Flash-abliterated-ds4-GGUF)<br><small>DeepSeek V4 Flash (MoE). For 192–256 GB Macs (M2 Ultra 192 GB, M3 Ultra 256 GB): ds4-Q2 or Q4_K.</small> | mit | 192 / 256 GB Macs | ds4-Q2 86.7 GB, Q2_K 99.7 GB, Q4_K 164.6 GB, MTP draft (speculative decoding) 3.8 GB | Not Ollama: antirez's ds4 engine, or a llama.cpp build with DeepSeek V4 support. |
-| [Kimi-K3](https://huggingface.co/moonshotai/Kimi-K3) · [GGUF](https://huggingface.co/unsloth/Kimi-K3-GGUF)<br><small>2.8T total, ~104B active per token (MoE: 896 experts, 16 + 2 shared); multimodal (MoonViT-V2), 1M tokens context. Custom "Kimi K3 License": open-weight, not open source (resale / revenue-share terms), so a pointer only — weights are never republished here. No abliterated build exists yet. The smallest quant (466 GB) nominally fits a 512 GB M3 Ultra but leaves too little for macOS and a real 1M-token context; the intended home is the owner's planned NVIDIA DGX Spark + M5 Studio rig. Weights released 2026-07-27.</small> | kimi-k3 | 512 GB Macs | UD-Q1_0 (community, Unsloth) 466 GB, UD-Q8_K_XL (full) 1560 GB | Not Ollama: a llama.cpp or vLLM build with Kimi K3 support; Moonshot suggests ~64 accelerators to serve. |
+| [DeepSeek-V4.1-Flash-UNCENSORED](https://huggingface.co/dealignai/DeepSeek-V4.1-Flash-UNCENSORED-FP8) · [GGUF](https://huggingface.co/Adolphsson/DeepSeek-V4.1-Flash-UNCENSORED-GGUF)<br><small>763B total, ~16B active per token (MoE), 1M tokens context. Very large and uncensored. For a 512 GB Mac: Q4_K_M is the largest that leaves room for macOS.</small> | mit | 512 GB Macs | Q2_K 270.6 GB, Q3_K_M 351.7 GB, Q4_K_M 426.1 GB, Q8_0 508 GB, mmproj-BF16 (vision projector) 1 GB | Not Ollama: antirez's ds4 engine, or a llama.cpp build with DeepSeek V4/V4.1 support. |
+| [Huihui-DeepSeek-V4-Flash-abliterated](https://huggingface.co/huihui-ai/Huihui-DeepSeek-V4-Flash-abliterated-ds4-GGUF)<br><small>DeepSeek V4 Flash (MoE). Large and abliterated. For 192 and 256 GB Macs, as ds4-Q2 or Q4_K.</small> | mit | 192 / 256 GB Macs | ds4-Q2 86.7 GB, Q2_K 99.7 GB, Q4_K 164.6 GB, MTP draft (speculative decoding) 3.8 GB | Not Ollama: antirez's ds4 engine, or a llama.cpp build with DeepSeek V4 support. |
+| [Kimi-K3](https://huggingface.co/moonshotai/Kimi-K3) · [GGUF](https://huggingface.co/unsloth/Kimi-K3-GGUF)<br><small>2.8T total, ~104B active per token (MoE: 896 experts, 16 + 2 shared); multimodal (MoonViT-V2), 1M tokens context. Reads pictures too. Even its smallest file leaves a 512 GB Mac too little room; it is meant for a rig of several machines. Its own licence limits resale, so it is only pointed to.</small> | kimi-k3 | 512 GB Macs | UD-Q1_0 (community, Unsloth) 466 GB, UD-Q8_K_XL (full) 1560 GB | Not Ollama: a llama.cpp or vLLM build with Kimi K3 support; Moonshot suggests ~64 accelerators to serve. |
+| [penclaw-GLM-5.3-abliterated](https://huggingface.co/audnai/penclaw-GLM-5.3-abliterated)<br><small>753B total (MoE); active count unverified. Too big for any Mac: it needs a server with datacenter graphics cards. Its maker approves every download by hand.</small> | mit | no Mac | FP8 safetensors, per variant (3 variants in repo: iter11_dense29_a1.4, iter12_max58_a1.4, iter4_span15_a1.4) 755.7 GB, INT4 (third-party estimate) 411 GB | Not Ollama, not any Mac: vLLM/SGLang-class serving on datacenter GPUs (INT4 still needs ~411 GB VRAM). No machine in the current fleet can hold it. |
+| [Mistral 5 Nano Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) · [GGUF](https://huggingface.co/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF/tree/main)<br><small>95.2B total, 6.7B active per token (MoE), context 1M advertised; not verified on Apple silicon. A preview from December 17, 2026. A 96 GB Mac could try it with a modest context; not downloaded or measured yet.</small> | mistral-5-ecosystem-open-weight-license | 96 GB Macs | MXFP4 text GGUF 53.4 GB, Q2_K text GGUF 44.2 GB | Recent llama.cpp with NemoChonk support, or Mistral-hosted mistral-5-nano API; no Kingmaker runtime proof. |
+| [Mistral 5 Flash Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)<br><small>422.1B total, 24.1B active per token (MoE), context 1M advertised; not verified locally. A preview from December 17, 2026. Runs at Mistral or on a server with several graphics cards; no file for a Mac.</small> | mistral-5-ecosystem-open-weight-license | no Mac | — | Mistral-hosted mistral-5-flash API or upstream-supported multi-GPU serving; no verified Apple-silicon runtime artifact selected. |
 
 ## Applications
 
@@ -204,15 +215,29 @@ Reviewed optional applications are pinned to an exact source revision and publis
 
 | Application | Version | Licence | Source | Install and use |
 |---|---|---|---|---|
-| MoneyPrinterTurbo<br><small>Generate short videos from a topic, script, local media, or configured AI providers.</small> | 1.3.9+c8dbf96 | MIT | [commit c8dbf96e](https://github.com/harry0703/MoneyPrinterTurbo/commit/c8dbf96e9dfee43b30f7c3f440175d6bd4de61de) | `kingmaker models library pull moneyprinterturbo`<br>`kingmaker models library use moneyprinterturbo` |
+| MoneyPrinterTurbo<br><small>Generate short videos from a topic, script, local media, or configured AI providers.</small> | 1.3.9+ronin.0824212 | MIT | [commit c8dbf96e](https://github.com/harry0703/MoneyPrinterTurbo/commit/c8dbf96e9dfee43b30f7c3f440175d6bd4de61de) | `kingmaker models library pull moneyprinterturbo`<br>`kingmaker models library use moneyprinterturbo` |
+
+## Skills
+
+Written down for the model to follow; nothing here runs by itself.
+
+| Skill | What it is for |
+|---|---|
+| [Source review](skills/kingmaker-source-review/SKILL.md) | Checks a source tool before anything is built on it: where it comes from, its licence, and what hardware it needs. |
 
 ## Install a pick with Kingmaker
 
 ```
+kingmaker models library                 # the picks for this Mac
+kingmaker models library list all        # everything in the library, the same list the Ronin Launcher shows
 kingmaker models library pull <tag>      # downloads the parts, checks every SHA-256, loads it into Ollama
 kingmaker models setup --pack <class>    # a whole pack
 kingmaker models bench                   # measure this Mac; then: kingmaker models library submit
 ```
+
+Open Jev's published file has an older layout that today's Ollama doesn't load. Kingmaker puts it right after the
+download: only rows move, no weight changes, and the result is checked too. By hand, in a Kingmaker checkout:
+`node scripts/gguf-loader-layout.mjs <in.gguf> <out.gguf> --by-head`.
 
 Submissions are scanned, then reviewed by the owner: see [CONTRIBUTING.md](CONTRIBUTING.md).
 

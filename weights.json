@@ -209,6 +209,12 @@
     "size": 1322975776,
     "sha256": "6245cd3cc2acc1a1fc17a83ed3437838de5511b284e0c769c5924a1dc868bd7f"
    }
-  ]
+  ],
+  "loader": {
+   "gguf": "zefancai-open-jev-2b-merged-abliterated.loader.gguf",
+   "sha256": "14b564d8f01666d24d177f9dafb351aae5bb331e4b785947dd2ace3d9d446bc7",
+   "size": 1322977824,
+   "byHead": true
+  }
  }
 }
