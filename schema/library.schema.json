@@ -254,6 +254,64 @@
                     }
                   }
                 }
+              },
+              "loader": {
+                "type": "object",
+                "description": "The same weights in the layout today's loader reads. Kingmaker makes this file from the published one right after the download and keeps it only when it has this SHA-256.",
+                "additionalProperties": false,
+                "required": [
+                  "gguf",
+                  "sha256",
+                  "size",
+                  "byHead"
+                ],
+                "properties": {
+                  "gguf": {
+                    "type": "string",
+                    "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]*\\.gguf$"
+                  },
+                  "sha256": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$"
+                  },
+                  "size": {
+                    "type": "integer",
+                    "minimum": 1
+                  },
+                  "byHead": {
+                    "type": "boolean",
+                    "description": "The joined query/key/value/gate rows stand head by head in the published file."
+                  }
+                }
+              }
+            }
+          },
+          "summary": {
+            "type": "string",
+            "description": "One or two plain sentences for a person: what it is for."
+          },
+          "changes": {
+            "type": "string",
+            "description": "What was changed and by whom, for NOTICE.md, when it was not only the builders named in \"from\"."
+          },
+          "checked": {
+            "type": "object",
+            "description": "How it was checked, for a model the bench cannot score (Open Jev is not a chat model).",
+            "additionalProperties": false,
+            "required": [
+              "on",
+              "result"
+            ],
+            "properties": {
+              "on": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "with": {
+                "type": "string"
+              },
+              "result": {
+                "type": "string"
               }
             }
           }
@@ -370,6 +428,36 @@
         }
       }
     },
+    "skills": {
+      "type": "array",
+      "description": "Skills in this repository: written down for a model to follow; nothing in them runs by itself.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "summary",
+          "path"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9-]{0,60}$"
+          },
+          "name": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^skills/[a-z0-9-]+/SKILL\\.md$"
+          }
+        }
+      }
+    },
     "bench": {
       "type": "array",
       "items": {
@@ -441,6 +529,10 @@
             "items": {
               "type": "string"
             }
+          },
+          "summary": {
+            "type": "string",
+            "description": "One or two plain sentences for a person."
           }
         }
       }
