@@ -31,3 +31,10 @@ Coder: 14 of 15 exact case hashes at 8 vCPU and 12 of 15 at 2 vCPU match the 4 v
 ## Final run coverage
 
 23 terminal run records, 224 case-attempt receipts, 222 recorded outputs (including truncated outputs). Five exact installed GGUF checkpoints attempted, four scored; one fails to load under the pinned runtime, and the sixth exact local catalog tag uses a tensor-layer format not supported by this runner. Remaining catalog variants are not benchmarked. Each synthetic capability is recorded separately; no live tool execution or production qualification was performed. Evidence-only review branch, not a model-pick update.
+
+## Downloadable reports
+
+- [Run-level scorecard (CSV)](2026-12-24/Kingmaker-Colosseum-Scorecard.csv): 23 terminal run records.
+- [Task-level results (CSV)](2026-12-24/Kingmaker-Colosseum-Task-Results.csv): 224 attempted case receipts, including 222 returned responses.
+
+Both are byte-for-byte copies of the delivered reports; the JSON record above remains the full machine-readable evidence, including limitations and catalog status.
