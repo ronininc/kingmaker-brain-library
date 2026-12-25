@@ -1,8 +1,8 @@
 {
  "schema": "kingmaker.brain-library/1",
  "repo": "ronininc/kingmaker-brain-library",
- "license": "LicenseRef-Ronin-Paid",
- "updatedAt": "2026-12-20T09:14:42.000Z",
+ "license": "LicenseRef-Ronin-Individual-Free-Company-Paid",
+ "updatedAt": "2026-12-24T20:17:16.000Z",
  "source": "ronininc/Kingmaker sol-ghost 989be97",
  "devices": [
   {
@@ -1531,7 +1531,14 @@
    "license": "apache-2.0",
    "kind": "merged-model",
    "redistributable": true,
-   "note": "STACK COMPOSITION (owner specification 2026-12-20): (1) BASE \u2014 huihui-ai/Huihui-Qwen3.5-2B-abliterated @ b2e291a65f29a9b148981fa5299caea5d35bd4c8, the ABLITERATED Qwen3.5-2B build (base weights sha256 568f9529262f887d\u2026, pin-verified at fetch, receipts in jev-abliterated-build-2026-12-20); (2) OPEN JEV ON TOP \u2014 the ZefanCai/Open-Jev-2B rank-8 LoRA merged once into that base (W' = W + 2.0\u00b7(B@A), fp32 \u2192 bf16) as a canonical checkpoint, then emitted per target; Open Jev sitting on top of the Qwen base is what keeps the stack fast; (3) KEV ORCHESTRATION LAYER \u2014 the stack serves under Ronin's personal KEV build, the orchestration fine-tuning layer for OpenJev (owner definition 2026-12-14), recorded as a layer reference in package.stack / package.serving \u2014 KEV is a tuning/method layer on the private engine side, NOT a weights artifact, and this entry carries no KEV weights. SCANNER BATTERY (owner designation 2026-12-20): the default pick for the scanner role on every class \u2014 Open Jev is the fast decision/scoring layer that powers Scripture Armor's scanners, registered as the scanner battery, not as a chat brain. SUPERSEDES the stock-base merged entry zefancai/open-jev-2b:merged (housing build 2026-11-14; base Qwen/Qwen3.5-2B @ 15852e8c16360a2fea060d615a32b45270f8a8fc; GGUF sha256 3fd8cc381e77cb\u2026), whose history is preserved in REGISTRATION-NOTES.md. The fp32 scalar decision head is a separate artifact whose wiring rides every target identically.",
+   "note": "STACK COMPOSITION (owner specification 2026-12-20): (1) BASE \u2014 huihui-ai/Huihui-Qwen3.5-2B-abliterated @ b2e291a65f29a9b148981fa5299caea5d35bd4c8, the ABLITERATED Qwen3.5-2B build (base weights sha256 568f9529262f887d\u2026, pin-verified at fetch, receipts in jev-abliterated-build-2026-12-20); (2) OPEN JEV ON TOP \u2014 the ZefanCai/Open-Jev-2B rank-8 LoRA merged once into that base (W' = W + 2.0\u00b7(B@A), fp32 \u2192 bf16) as a canonical checkpoint, then emitted per target; Open Jev sitting on top of the Qwen base is what keeps the stack fast; (3) KEV ORCHESTRATION LAYER \u2014 the stack serves under Ronin's personal KEV build, the orchestration fine-tuning layer for OpenJev (owner definition 2026-12-14), recorded as a layer reference in package.stack / package.serving \u2014 KEV is a tuning/method layer on the private engine side, NOT a weights artifact, and this entry carries no KEV weights. SCANNER BATTERY (owner designation 2026-12-20): the default pick for the scanner role on every class \u2014 Open Jev is the fast decision/scoring layer that powers Scripture Armor's scanners, registered as the scanner battery, not as a chat brain. SUPERSEDES the stock-base merged entry zefancai/open-jev-2b:merged (housing build 2026-11-14; base Qwen/Qwen3.5-2B @ 15852e8c16360a2fea060d615a32b45270f8a8fc; GGUF sha256 3fd8cc381e77cb\u2026) (the stock build, kept here by its sha256 only). The fp32 scalar decision head is a separate artifact whose wiring rides every target identically. FILE LAYOUT (2026-12-24): the published file (GGUF sha256 6245cd3cc2acc1a1fc17a83ed3437838de5511b284e0c769c5924a1dc868bd7f) does not load as it is in today's Ollama: in each of the 18 recurrent blocks it keeps query, key, value and gate joined in one tensor and beta and alpha in another (\"tensor 'blk.0.ssm_beta.weight' not found\"), and the joined query/key/value/gate rows stand head by head, not in the order the loader reads. Kingmaker makes the file the loader reads from it, right after the download (weights.loader): 36 pairs split, the rows of 18 of them put in the loader's order, no value changed or requantized, and kept only when it has the SHA-256 written there. By hand: node scripts/gguf-loader-layout.mjs <in.gguf> <out.gguf> --by-head, in a Kingmaker checkout. It works AFTER the big model: the biggest model that fits answers or writes, then Jev sorts, chooses and checks.",
+   "summary": "Works after the big model has answered: it sorts, chooses and checks. Not a chat model.",
+   "changes": "the abliteration and the Open Jev adapter are by the builders named. Ronin Inc. merged the adapter into the base, quantized the result, and Kingmaker puts its tensors in the layout and row order today's loader reads.",
+   "checked": {
+    "on": "2026-12-24",
+    "with": "Ollama 0.40.25 on Linux",
+    "result": "Loads and answers. Sorted 11 of 12 short texts right and got 9 of 12 yes/no questions right (the stock build: all 24). Its score through the decision head is not tested yet."
+   },
    "capabilities": [
     "scoring"
    ],
@@ -1579,7 +1586,13 @@
       "size": 1322975776,
       "sha256": "6245cd3cc2acc1a1fc17a83ed3437838de5511b284e0c769c5924a1dc868bd7f"
      }
-    ]
+    ],
+    "loader": {
+     "gguf": "zefancai-open-jev-2b-merged-abliterated.loader.gguf",
+     "sha256": "14b564d8f01666d24d177f9dafb351aae5bb331e4b785947dd2ace3d9d446bc7",
+     "size": 1322977824,
+     "byHead": true
+    }
    },
    "package": {
     "type": "merged-model+scalar-head",
@@ -2607,9 +2620,9 @@
    "from": "ollama local/rvn-iq4_xs-mtp",
    "base": null,
    "license": null,
-   "kind": "stock",
+   "kind": "heretic",
    "redistributable": false,
-   "note": null,
+   "note": "The Qwen3.8 27B Heretic build \"RVN\" (RVN-IQ4_XS-mtp.gguf, from 0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF), loaded from a local file on the Mac that measured it.",
    "capabilities": [
     "tools",
     "thinking",
@@ -2885,6 +2898,7 @@
    ],
    "runtime": "Not Ollama: antirez's ds4 engine, or a llama.cpp build with DeepSeek V4/V4.1 support.",
    "note": "Weight-level abliteration. For a 512 GB Mac (M3 Ultra Mac Studio): Q4_K_M (426 GB) is the largest that leaves room for macOS; Q8_0 (508 GB) does not fit.",
+   "summary": "Very large and uncensored. For a 512 GB Mac: Q4_K_M is the largest that leaves room for macOS.",
    "slug": "deepseek-v4.1-flash-uncensored",
    "status": "option",
    "basis": "estimate",
@@ -2928,6 +2942,7 @@
    ],
    "runtime": "Not Ollama: antirez's ds4 engine, or a llama.cpp build with DeepSeek V4 support.",
    "note": "For 192\u2013256 GB Macs (M2 Ultra 192 GB, M3 Ultra 256 GB): ds4-Q2 or Q4_K.",
+   "summary": "Large and abliterated. For 192 and 256 GB Macs, as ds4-Q2 or Q4_K.",
    "slug": "huihui-deepseek-v4-flash-abliterated",
    "status": "option",
    "basis": "estimate",
@@ -2961,6 +2976,7 @@
    ],
    "runtime": "Not Ollama: a llama.cpp or vLLM build with Kimi K3 support; Moonshot suggests ~64 accelerators to serve.",
    "note": "Custom \"Kimi K3 License\": open-weight, not open source (resale / revenue-share terms), so a pointer only \u2014 weights are never republished here. No abliterated build exists yet. The smallest quant (466 GB) nominally fits a 512 GB M3 Ultra but leaves too little for macOS and a real 1M-token context; the intended home is the owner's planned NVIDIA DGX Spark + M5 Studio rig. Weights released 2026-07-27.",
+   "summary": "Reads pictures too. Even its smallest file leaves a 512 GB Mac too little room; it is meant for a rig of several machines. Its own licence limits resale, so it is only pointed to.",
    "slug": "kimi-k3",
    "status": "option",
    "basis": "estimate",
@@ -2979,9 +2995,7 @@
    "from": "audnai/penclaw-GLM-5.3-abliterated",
    "params": "753B total (MoE); active count unverified",
    "context": null,
-   "forRamGb": [
-    512
-   ],
+   "forRamGb": [],
    "files": [
     {
      "quant": "FP8 safetensors, per variant (3 variants in repo: iter11_dense29_a1.4, iter12_max58_a1.4, iter4_span15_a1.4)",
@@ -2994,6 +3008,7 @@
    ],
    "runtime": "Not Ollama, not any Mac: vLLM/SGLang-class serving on datacenter GPUs (INT4 still needs ~411 GB VRAM). No machine in the current fleet can hold it.",
    "note": "Two repos. The reel's audnai/penclaw-GLM-5.3-abliterated-for-offensive-cyber was DISABLED by Hugging Face under its Content Policy (HF commit e8e68a646dce5bda37533d9e0074a3cb2d4be28c; file downloads return 401). The sibling audnai/penclaw-GLM-5.3-abliterated SURVIVES \u2014 not disabled, 1,703 downloads, HF commit 027ae98a6f9dc37093b26759d7b8dbbfed9a97f8, last modified 2026-09-02 \u2014 but is manually gated: the author approves each download, so the bytes are not freely fetchable. Hugging Bay catalogs the sibling (artifact hf-model-audnai-penclaw-glm-5-3-abliterated; its pin matches HF) but hosts 0 files for it as of 2026-10-21. Whole family ~2.27 TB across variants. Sourcing paths when wanted: HF access request through the author's gate, or a Hugging Bay ingest request. Card license MIT (disabled repo); sibling license unrecorded upstream. Flagged by @hatsunama, reel Dd9B5RbR11F.",
+   "summary": "Too big for any Mac: it needs a server with datacenter graphics cards. Its maker approves every download by hand.",
    "slug": "penclaw-glm-5.3-abliterated",
    "status": "option",
    "basis": "estimate",
@@ -3029,6 +3044,7 @@
    ],
    "runtime": "Recent llama.cpp with NemoChonk support, or Mistral-hosted mistral-5-nano API; no Kingmaker runtime proof.",
    "note": "Upstream public preview, December 17, 2026. Discovery only; plausible 96 GB Apple-silicon test at modest context with adequate disk and runtime headroom. Not downloaded, benchmarked, or admitted as a local pick.",
+   "summary": "A preview from December 17, 2026. A 96 GB Mac could try it with a modest context; not downloaded or measured yet.",
    "slug": "mistral-5-nano-preview",
    "status": "option",
    "basis": "estimate",
@@ -3052,6 +3068,7 @@
    "files": [],
    "runtime": "Mistral-hosted mistral-5-flash API or upstream-supported multi-GPU serving; no verified Apple-silicon runtime artifact selected.",
    "note": "Upstream public preview, December 17, 2026. Discovery only, not a 96 GB Studio fit. No local quant or accelerator configuration claimed. No weights mirrored or benchmarked, no active pick.",
+   "summary": "A preview from December 17, 2026. Runs at Mistral or on a server with several graphics cards; no file for a Mac.",
    "slug": "mistral-5-flash-preview",
    "status": "option",
    "basis": "estimate",
@@ -3100,6 +3117,14 @@
     "url": "http://127.0.0.1:8510"
    },
    "credentials": "Provider credentials are optional and stay in the application config; Kingmaker never bundles them."
+  }
+ ],
+ "skills": [
+  {
+   "id": "kingmaker-source-review",
+   "name": "Source review",
+   "summary": "Checks a source tool before anything is built on it: where it comes from, its licence, and what hardware it needs.",
+   "path": "skills/kingmaker-source-review/SKILL.md"
   }
  ],
  "bench": [
