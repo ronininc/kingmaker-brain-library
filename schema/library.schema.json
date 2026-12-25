@@ -17,7 +17,7 @@
       "type": "string"
     },
     "license": {
-      "const": "LicenseRef-Ronin-Paid"
+      "const": "LicenseRef-Ronin-Individual-Free-Company-Paid"
     },
     "updatedAt": {
       "type": "string"
