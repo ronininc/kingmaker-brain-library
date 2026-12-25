@@ -1,0 +1,18 @@
+# Memphis Palace — Colosseum evidence
+
+Measured task-specific records for Kingmaker's brain selection review. This directory stores evidence, not routing policy and not a change to `library.json` model picks. The task record schema is deliberately separate from the legacy `bench/vm` tool-call benchmark schema: do not combine their scores or interpret CPU-only memory as native GPU capacity.
+
+- [Studio 96 GiB, December 24, 2026](colosseum-studio-96g-20261224.json): 16 completed or terminal run records, four publisher-matched checkpoints attempted, 55 catalog variants accounted for. Guest RAM 2/4/6/8 GiB, four virtual CPUs, zero swap, Ubuntu ARM64, pinned llama.cpp b13705.
+- Record fields separate strict correctness, reference correctness, truncation, load compatibility, OOM, unrun cases, memory, timing, and artifact hashes. Notes-only minimums require repeated passes; whole-suite completion is not the same as full correctness.
+- No result is an authorization to download, switch models, or execute model-generated actions. A missing/failed-runtime checkpoint is unscored. The same physical host does not establish performance on other chips.
+
+## Snapshot
+
+| Brain | Lowest completed mixed suite | Strict / 15 | Reference correct / 15 | Repeated notes-only pass |
+|---|---:|---:|---:|---:|
+| Qwen3 1.7B | 4 GiB | 6 | 8 | 2 GiB |
+| Qwen2.5 Coder 7B | 6 GiB | 5 | 10 | 6 GiB |
+| Qwen3 8B | 8 GiB | 8 | 11 | 6 GiB |
+| Qwen3.5 2B | Unscored (runtime incompatibility) | — | — | — |
+
+These are preliminary synthetic task results, not production workload guarantees. The smaller Qwen3 and larger Qwen3 both encountered in-guest OOM below their completed mixed-workload tiers. Coder 7B failed 4 GiB allocation. No physical GPU or different chip was benchmarked.
