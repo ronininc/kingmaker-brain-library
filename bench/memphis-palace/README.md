@@ -2,7 +2,7 @@
 
 Measured task-specific records for Kingmaker's brain selection review. This directory stores evidence, not routing policy and not a change to `library.json` model picks. The task record schema is deliberately separate from the legacy `bench/vm` tool-call benchmark schema: do not combine their scores or interpret CPU-only memory as native GPU capacity.
 
-- [Studio 96 GiB, December 24, 2026](colosseum-studio-96g-20261224.json): 19 completed or terminal run records, four publisher-matched checkpoints attempted plus one exact local DeepSeek checkpoint, 55 catalog variants accounted for. Guest RAM 2/4/6/8/16 GiB, four and eight virtual CPUs, zero swap, Ubuntu ARM64, pinned llama.cpp b13705.
+- [Studio 96 GiB, December 24, 2026](colosseum-studio-96g-20261224.json): 20 completed or terminal run records, four publisher-matched checkpoints attempted plus one exact local DeepSeek checkpoint, 55 catalog variants accounted for. Guest RAM 2/4/6/8/16 GiB, two, four and eight virtual CPUs, zero swap, Ubuntu ARM64, pinned llama.cpp b13705.
 - Record fields separate strict correctness, reference correctness, truncation, load compatibility, OOM, unrun cases, memory, timing, and artifact hashes. Notes-only minimums require repeated passes; whole-suite completion is not the same as full correctness.
 - No result is an authorization to download, switch models, or execute model-generated actions. A missing/failed-runtime checkpoint is unscored. The same physical host does not establish performance on other chips.
 
@@ -20,9 +20,9 @@ These are preliminary synthetic task results, not production workload guarantees
 
 ## Paired CPU profiles (scaled thread policy)
 
-| Brain / fixed guest RAM | 4 vCPU mean | 8 vCPU mean | Scores |
-|---|---:|---:|---|
-| Qwen2.5 Coder 7B / 6 GiB | 8.161 s | 5.011 s | 5 strict, 10 reference-correct at both |
-| Qwen3 1.7B / 4 GiB | 11.539 s | 8.111 s | 6 strict, 8 reference-correct at both |
+| Brain / fixed guest RAM | 2 vCPU mean | 4 vCPU mean | 8 vCPU mean | Scores |
+|---|---:|---:|---:|---|
+| Qwen2.5 Coder 7B / 6 GiB | 14.322 s | 8.161 s | 5.011 s | 5 strict, 10 reference-correct at all three |
+| Qwen3 1.7B / 4 GiB | Not measured yet | 11.539 s | 8.111 s | 6 strict, 8 reference-correct at both |
 
-Coder: 14 of 15 exact case hashes match; the remaining answer was independently regraded (same incorrect function). Qwen3 1.7B: 1 of 15 matches, 14 differing outputs independently regraded; aggregate scores stayed the same. CPU/thread policy must be part of the evidence key. Same Studio physical chip, configured decode and batch threads equal vCPU count, single paired timing measurement. This is not a different physical computer or a statistical speed guarantee.
+Coder: 14 of 15 exact case hashes at 8 vCPU and 12 of 15 at 2 vCPU match the 4 vCPU control. The remaining answers were independently regraded; scores stayed identical. Qwen3 1.7B: 1 of 15 matches, 14 differing outputs independently regraded; aggregate scores stayed the same. CPU/thread policy must be part of the evidence key. Same Studio physical chip, configured decode and batch threads equal vCPU count, single paired timing measurement. This is not a different physical computer or a statistical speed guarantee.
