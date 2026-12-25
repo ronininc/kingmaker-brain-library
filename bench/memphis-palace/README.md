@@ -2,7 +2,7 @@
 
 Measured task-specific records for Kingmaker's brain selection review. This directory stores evidence, not routing policy and not a change to `library.json` model picks. The task record schema is deliberately separate from the legacy `bench/vm` tool-call benchmark schema: do not combine their scores or interpret CPU-only memory as native GPU capacity.
 
-- [Studio 96 GiB, December 24, 2026](colosseum-studio-96g-20261224.json): 17 completed or terminal run records, four publisher-matched checkpoints attempted plus one exact local DeepSeek checkpoint, 55 catalog variants accounted for. Guest RAM 2/4/6/8/16 GiB, four virtual CPUs, zero swap, Ubuntu ARM64, pinned llama.cpp b13705.
+- [Studio 96 GiB, December 24, 2026](colosseum-studio-96g-20261224.json): 18 completed or terminal run records, four publisher-matched checkpoints attempted plus one exact local DeepSeek checkpoint, 55 catalog variants accounted for. Guest RAM 2/4/6/8/16 GiB, four and eight virtual CPUs, zero swap, Ubuntu ARM64, pinned llama.cpp b13705.
 - Record fields separate strict correctness, reference correctness, truncation, load compatibility, OOM, unrun cases, memory, timing, and artifact hashes. Notes-only minimums require repeated passes; whole-suite completion is not the same as full correctness.
 - No result is an authorization to download, switch models, or execute model-generated actions. A missing/failed-runtime checkpoint is unscored. The same physical host does not establish performance on other chips.
 
@@ -17,3 +17,11 @@ Measured task-specific records for Kingmaker's brain selection review. This dire
 | Qwen3.5 2B | Unscored (runtime incompatibility) | — | — | — |
 
 These are preliminary synthetic task results, not production workload guarantees. The smaller Qwen3 and larger Qwen3 both encountered in-guest OOM below their completed mixed-workload tiers. Coder 7B failed 4 GiB allocation. No physical GPU or different chip was benchmarked.
+
+## Paired CPU profiles (scaled thread policy)
+
+| Brain / fixed guest RAM | 4 vCPU mean | 8 vCPU mean | Scores |
+|---|---:|---:|---|
+| Qwen2.5 Coder 7B / 6 GiB | 8.161 s | 5.011 s | 5 strict, 10 reference-correct at both |
+
+14 of 15 exact case hashes match; the remaining answer was independently regraded (same incorrect function). Same Studio physical chip, configured decode and batch threads equal vCPU count, single paired timing measurement. This is not a different physical computer or a statistical speed guarantee.
