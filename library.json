@@ -2850,7 +2850,7 @@
    "license": "apache-2.0",
    "kind": "stock",
    "redistributable": false,
-   "summary": "Meta Muse Glimmer 1.5 30B (local Ollama option): 19 GB download and 32 GB Mac recommended by Ollama; actual RAM, context, compatibility and benchmark not verified. Distinct from the original Muse Glimmer 30B and hosted Muse platform.",
+   "summary": "Meta Muse Glimmer 1.5 30B (local Ollama option): 19 GB download, 32 GB Mac recommendation and up to 1M tokens advertised by Ollama; actual RAM, context, compatibility and benchmark not verified. Distinct from the original Muse Glimmer 30B and hosted Muse platform.",
    "note": "Official model card: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B (Apache-2.0; multimodal agentic/coding model). Ollama registry: https://ollama.com/library/muse-glimmer-1.5 (local tag, 19 GB and up to 1M context advertised; 32 GB Mac recommendation is not a measured floor). Select only after owner review, spare disk and runtime verification; no auto-download, no cloud tag, no mirrored weights.",
    "capabilities": [
     "completion",
