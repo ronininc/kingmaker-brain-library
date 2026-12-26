@@ -10,10 +10,31 @@ The local models [Kingmaker](https://github.com/ronininc/Kingmaker) suggests for
 benchmarks behind each pick, and the weights. Abliterated and uncensored builds are preferred wherever one measured
 well. Machine-readable: [`library.json`](library.json) (schema: [`schema/library.schema.json`](schema/library.schema.json)).
 
-**Picks come from measurements, not claims.** Every Mac that runs `kingmaker models bench` adds its results to
-[`bench/`](bench/). A class is **measured** once its own results are in, and an **estimate** until then. So the more
-Macs that test, the more of this table is measured. A 30-day churn scan finds new builds, and a benchmark decides
-whether one replaces a pick.
+**Catalog snapshot (December 25, 2026):** 56 model entries (50 local catalog entries and 6 larger-model options), 52 listed Apple-silicon hardware configurations, 6 memory classes, 1 optional application and 1 source-review skill. The catalog marks 13 local entries as picks and 37 as options. These are catalog entries, not 56 measured models or 52 independently tested physical machines.
+
+**Picks come from measurements, not claims.** Published evidence informs review of model picks; a catalog entry, model download, successful load or benchmark alone does not authorize switching, executing model output or modifying a routing policy. Of the six memory classes, three have measurement records and three remain estimates. The measured class records describe their actual test host/profile, not every device in the class.
+
+## New task-specific evidence: Colosseum / Memphis Palace
+
+The [Memphis Palace benchmark archive](bench/memphis-palace/README.md) is the run-level and task-level evidence register. It supplements, rather than replaces, the older class/VM records under [bench](bench/). The December 24 Studio 96 GiB CPU-VM campaign recorded 23 terminal runs, 224 attempted cases and 222 returned outputs (including truncated outputs). The same physical Studio was used for multiple isolated RAM/CPU profiles; this is not a comparison of separate physical devices or native GPU performance.
+
+| Measured checkpoint family | Lowest completed 15-task mixed guest | Strict / 15 | Reference correct / 15 | Repeated notes-only pass |
+|---|---:|---:|---:|---:|
+| Qwen3 1.7B | 4 GiB | 6 | 8 | 2 GiB |
+| Qwen2.5 Coder 7B | 6 GiB | 5 | 10 | 6 GiB |
+| Qwen3 8B | 8 GiB | 8 | 11 | 6 GiB |
+| DeepSeek R1 14B (exact local checkpoint) | 16 GiB | 6 | 11 | Not measured |
+| Qwen3.5 2B | Runtime incompatible / unscored | — | — | — |
+
+These are synthetic coding, rendering, research, multi-step and note-taking tests. Each exact checkpoint, runtime, guest RAM/CPU/thread setting, output cap, score and observable failure is recorded separately. Faster profiles may truncate more answers. No tested checkpoint passed everything. The December 25 structured-workflow screening and independent holdout are separately indexed there; they are not evidence of live CRM qualification. No automatic picks change from this evidence alone.
+
+The local **Muse Glimmer 1.5 30B** entry is an option, separate from the original Muse Glimmer 30B. Its benchmark has not yet run; the 19 GB download, 32 GB Mac recommendation and 1M context headline are publisher figures, not measurements.
+
+## Repository boundaries
+
+- This Brain Library is the discoverable catalog, model provenance and sanitized evaluation evidence. Binary assets may be external or separately stored by digest; a tag, checksum or pointer is not a restored model.
+- Kingmaker owns the model acquisition, verification, residency, task selection and execution logic. Solomon/TSS owns its user-facing and governed model-router integration. The private weight store retains model blobs and raw archived QA evidence; never copy large weights into application source or treat test receipts as runtime code.
+- A compatible client may refresh verified metadata without installing code. New executable capabilities require a compatible signed release, owner approval where required, and actual readiness verification.
 
 ## The Ronin Engine — Stack Schema
 
@@ -56,7 +77,7 @@ flowchart TD
 - **Kingmaker** — the orchestration layer under Solomon. It does the work only Kingmaker can do (reverse engineering, rendering, and that class of work), sends the Hermes agent and OpenBot the jobs each is best at, carries the Ronin skills, and chooses the pinned brains.
 - **Hermes agent** and **OpenBot** — specialty levels under Kingmaker, each doing the work it is best at.
 - **The Ronin skills** are part of the stack because Kingmaker is: the skills ride with Kingmaker, not as a separate download.
-- **The Brain Library** is the catalog of brains. Every level pins a brain — Kingmaker pins one, the Hermes agent pins a different one, OpenBot pins a different one again — like a filter. Kingmaker chooses every pin for each task with its weight-and-capability hunter, so the best output is always the one in control.
+- **The Brain Library** is the catalog of brains. Every level pins a brain — Kingmaker pins one, the Hermes agent pins a different one, OpenBot pins a different one again — like a filter. Kingmaker chooses every pin for each task with its weight-and-capability hunter, so each task can use the best-supported compatible pin for the evidence and available hardware; a pin is not a correctness guarantee.
 - **Hands of Horus** is Kingmaker's always-on maintenance: it keeps the system maintained, clears old data, and improves the system while it maintains it, so the user never has to do anything but talk.
 
 **How a request flows**
@@ -101,7 +122,7 @@ Ronin Inc charges when you want us to set things up and configure them for you.
 | 48 GB · Studio | 48 GB (M3 Max, M4 Pro/Max, M5 Pro/Max) | `qwen3-abliterated:1.7b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | `qwen3.5-abliterated:4b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `zefancai/open-jev-2b:merged-abliterated` | 26 GB | 32k | 3 | on | on | estimate |
 | 64 GB · Max | 64 GB and up (Max, Ultra, Studio) | `qwen3-abliterated:1.7b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | `gemma4:e4b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `zefancai/open-jev-2b:merged-abliterated` | 40 GB | 64k | 4 | on | on | estimate |
 
-## Every Mac
+## Catalogued Mac configurations
 
 | Chip | RAM | GB/s | Pack |
 |---|---|---|---|
@@ -210,11 +231,14 @@ Ronin Inc charges when you want us to set things up and configure them for you.
 | `mradermacher/Qwen3.8-27B-i1-GGUF:i1-IQ4_XS` | stock | apache-2.0 | option | not yet | — |
 | `mradermacher/MiMo-V2.6-Distill-Qwen-9B-i1-GGUF:i1-Q4_K_M` | stock | mit | option | pointer only | — |
 | `mradermacher/Muse-Glimmer-30B-i1-GGUF:i1-IQ4_XS` | stock | apache-2.0 | option | not yet | — |
+| `muse-glimmer-1.5` (local Ollama, 30B) | stock | apache-2.0 | option | not yet | — |
 | `bartowski/RecursiveSI_flint-GGUF:IQ4_XS` | stock | apache-2.0 | option | not yet | — |
+
+**Muse Glimmer 1.5:** [Meta model card](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B); [Ollama local tag](https://ollama.com/library/muse-glimmer-1.5). Publisher headline: 19 GB download, 32 GB Mac recommendation, up to 1M context. Actual context, memory and benchmark are unverified. No weights mirrored or downloaded; no automatic pick, no hosted version.
 
 ## For bigger Macs (options, not measured here)
 
-Listed for when a bigger Mac arrives. Never picked automatically, not benchmarked here, and the weights are linked upstream, not republished. These do not run in Ollama.
+Listed for when a bigger Mac arrives. Never picked automatically, not benchmarked here, and the weights are linked upstream, not republished. A supported Ollama route is not verified for these larger options.
 
 | Model | Licence | For | Files | Runtime |
 |---|---|---|---|---|
@@ -259,3 +283,9 @@ Submissions are scanned, then reviewed by the owner: see [CONTRIBUTING.md](CONTR
 
 Each model keeps its own licence: see [NOTICE.md](NOTICE.md). A model without a licence on its card is listed and
 measured here, but its weights are not republished.
+
+### Intended OpenJEV mesh handoff (not yet end-to-end qualified)
+
+Kingmaker dispatches each authorized job. Obliterated OpenJEV is intended to sit between completed stages: read the canonical job and result, preserve provenance and owner approval, translate the relevant context into the next brain's supported task format, and recommend the most effective **eligible** brain based on exact task-specific evidence, real hardware, runtime and availability. Hermes and OpenBot are specialty receivers. The receiving brain validates its handoff; the disposition and observed result return to the evidence register. Local brains and explicitly approved supported provider APIs are separate eligible lanes; a personal membership or advertised benchmark is not permission to automate that service.
+
+Solomon is the optional command-intake and business-governance layer, applying approved business rules before delivery through its display. Kingmaker's display presents the direct engine result with provenance. The display path never changes tool authorization, tenant boundaries, provider rules or safety. OpenJEV's existing load/decision proof does not yet establish general semantic handoff translation across every model.
