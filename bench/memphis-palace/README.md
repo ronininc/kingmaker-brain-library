@@ -38,3 +38,9 @@ Coder: 14 of 15 exact case hashes at 8 vCPU and 12 of 15 at 2 vCPU match the 4 v
 - [Task-level results (CSV)](2026-12-24/Kingmaker-Colosseum-Task-Results.csv): 224 attempted case receipts, including 222 returned responses.
 
 Both are byte-for-byte copies of the delivered reports; the JSON record above remains the full machine-readable evidence, including limitations and catalog status.
+
+## December 25 — Native Studio Muse Glimmer 1.5
+
+- [Measured report](2026-12-25/glimmer-colosseum-report.md) · [machine-readable record](2026-12-25/glimmer-colosseum-report.json).
+- Exact local Apple MLX NVFP4 model: 6/10 coding, 5/5 small agentic tasks (including 52,686 evaluated prompt tokens), 3 full defensive answers and one truncated partial. The official local Claude launch smoke passed. Native Metal inference is not comparable to the earlier CPU-VM-only runs; code execution was isolated in an offline ARM64 guest. Separate raw evidence is preserved privately.
+- Ollama resident runner reported 262,144 context despite requested 32,768/65,536 options. No 1M-context or full-precision enterprise equivalence claim. No changes to model picks or live routing.
