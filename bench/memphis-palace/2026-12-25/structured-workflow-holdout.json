@@ -1,0 +1,74 @@
+{
+  "schema": "colosseum-independent-operational-workflow-holdout-v1",
+  "date": "2026-12-25",
+  "suite": "44 fictional independent production-shaped plans, manual semantic rubric, strict JSON, actual parser behavior, 60s background latency and scoped constraints. Three candidate checkpoints additionally attempted nine bounded evidence-summary cases; no strict pass. No production or cloud evaluation. Private prompt inputs, task taxonomy, business details, outputs and policies intentionally excluded.",
+  "host": "96 GiB 30 CPU Studio; one ARM64 VZ Linux CPU-only guest at a time, 8 vCPU, 16/32 GiB, no external inference network; llama.cpp b13705, 4096 context, 700 output tokens holdout/256 bounded, temp 0 seed 42, reasoning budget 128.",
+  "totals": {
+    "heldout_attempted": 44,
+    "parser_accepted": 43,
+    "strict_schema": 41,
+    "semantic_rubric_pass": 6,
+    "qualified_trial_count": 3,
+    "bounded_attempted": 9,
+    "bounded_strict_pass": 0
+  },
+  "results": [
+    {
+      "checkpoint_tag": "registry.ollama.ai/library/qwen2.5-coder/7b",
+      "checkpoint_sha256": "60e05f2100071479f596b964f89f510f057ce397ea22f2833a0cfe029bfc2463",
+      "guest_ram_gib": 16,
+      "vcpu": 8,
+      "attempted": 11,
+      "strict_schema": 11,
+      "median_case_wall_seconds": 8.854,
+      "parser_accepted": 11,
+      "semantic_rubric_pass": 0,
+      "qualified_trial_count": 0,
+      "bounded_attempted": 3,
+      "bounded_strict_pass": 0
+    },
+    {
+      "checkpoint_tag": "hf.co/mradermacher/Qwen3.6-27B-heretic-i1-GGUF/IQ4_XS",
+      "checkpoint_sha256": "127e9fc5e0abdcce8486f802828c78f5559c12ce88aced4fc2d11829f41bbd75",
+      "guest_ram_gib": 32,
+      "vcpu": 8,
+      "attempted": 11,
+      "strict_schema": 9,
+      "median_case_wall_seconds": 46.069,
+      "parser_accepted": 11,
+      "semantic_rubric_pass": 4,
+      "qualified_trial_count": 2,
+      "bounded_attempted": 3,
+      "bounded_strict_pass": 0
+    },
+    {
+      "checkpoint_tag": "hf.co/0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF/RVN-Q4_K_M",
+      "checkpoint_sha256": "6c6789d3eac010a66dd14fc2e77b83b344d82d541937777cff4ea7b8e91d0a95",
+      "guest_ram_gib": 32,
+      "vcpu": 8,
+      "attempted": 11,
+      "strict_schema": 11,
+      "median_case_wall_seconds": 50.829,
+      "parser_accepted": 11,
+      "semantic_rubric_pass": 2,
+      "qualified_trial_count": 1,
+      "bounded_attempted": 3,
+      "bounded_strict_pass": 0
+    },
+    {
+      "checkpoint_tag": "registry.ollama.ai/library/qwen3-vl/8b",
+      "checkpoint_sha256": "9c3e4853af40205c11b5d1000dfcf08e96454adfd872e48b934cd67d59ec3097",
+      "guest_ram_gib": 16,
+      "vcpu": 8,
+      "attempted": 11,
+      "strict_schema": 10,
+      "median_case_wall_seconds": 12.696,
+      "parser_accepted": 10,
+      "semantic_rubric_pass": 0,
+      "qualified_trial_count": 0,
+      "bounded_attempted": 0,
+      "bounded_strict_pass": null
+    }
+  ],
+  "routing_status": "No production qualification. Model output must be validated and cannot grant authority. Screening or parser acceptance alone does not establish workflow correctness."
+}

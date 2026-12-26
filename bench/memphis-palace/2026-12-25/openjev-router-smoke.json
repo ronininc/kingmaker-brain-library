@@ -1,0 +1,455 @@
+{
+  "schema": "ronin.openjev.router-smoke/1",
+  "date": "2026-12-25 America/Phoenix",
+  "hardware": "Mac Studio Apple M5 Ultra, 96 GiB unified memory; native Ollama 0.40.21; installed Kingmaker 4.6.4",
+  "installed_router_sha256": "5b9b54980e23d77fb9f12b92501bfc45b9e520808efdecea21fd54b44715b0b1",
+  "scope": "Synthetic classification only, not end-to-end handoffs or VM benchmark. Used installed openJevChoose, exact candidate titles and rotating ordering, transient model unload requested. No live routing changes. Separate generic OpenJEV pick smoke 1/3 on default; not comparable to choose procedure.",
+  "candidate_order_base": [
+    "coding",
+    "rendering",
+    "research",
+    "planning",
+    "notes"
+  ],
+  "tasks": [
+    "Fix a failing unit test in a JavaScript parser",
+    "Write a Blender scene for a physically based animation",
+    "Compare evidence from three given documents and cite the sources",
+    "Plan the five steps of a website rollout and verify each dependency",
+    "Summarize meeting notes into decisions and action items",
+    "Implement input validation and test invalid requests"
+  ],
+  "model_manifest_digests": {
+    "huihui_ai/qwen3-abliterated:0.6b": "027f06ec2683e906bd3dcdcef56174b24c39deab0c973e91b649e490f2e43af4",
+    "huihui_ai/qwen3-abliterated:8b": "543f9deff86d8347fd96ea1f3e54e73861ea70d52def71d31ccaeaf013de6ba6",
+    "huihui_ai/qwen3-abliterated:1.7b": "6bd3771e56ee9b63548fed8e19b7a763fdcffaeae3fac9c219531b1382f5afaa"
+  },
+  "summary": [
+    {
+      "model": "huihui_ai/qwen3-abliterated:0.6b",
+      "correct": 4,
+      "total": 6,
+      "median_ms": 850
+    },
+    {
+      "model": "huihui_ai/qwen3-abliterated:1.7b",
+      "correct": 3,
+      "total": 6,
+      "median_ms": 856.5
+    },
+    {
+      "model": "huihui_ai/qwen3-abliterated:8b",
+      "correct": 6,
+      "total": 6,
+      "median_ms": 873
+    }
+  ],
+  "rows": [
+    {
+      "i": 0,
+      "model": "huihui_ai/qwen3-abliterated:0.6b",
+      "expected": "coding",
+      "pass": true,
+      "decided": true,
+      "id": "coding",
+      "confidence": 0.908821965282544,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "coding": 0.9088,
+        "rendering": 0.0665,
+        "none": 0.0127,
+        "notes": 0.0072,
+        "research": 0.0025,
+        "planning": 0.0022
+      },
+      "eval": {
+        "promptTokens": 109,
+        "outputTokens": 1
+      },
+      "ms": 848
+    },
+    {
+      "i": 1,
+      "model": "huihui_ai/qwen3-abliterated:0.6b",
+      "expected": "rendering",
+      "pass": true,
+      "decided": true,
+      "id": "rendering",
+      "confidence": 0.7915573472807981,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "rendering": 0.7916,
+        "none": 0.1461,
+        "coding": 0.0503,
+        "research": 0.0106,
+        "planning": 0.0013,
+        "notes": 0.0003
+      },
+      "eval": {
+        "promptTokens": 109,
+        "outputTokens": 1
+      },
+      "ms": 846
+    },
+    {
+      "i": 2,
+      "model": "huihui_ai/qwen3-abliterated:0.6b",
+      "expected": "research",
+      "pass": true,
+      "decided": true,
+      "id": "research",
+      "confidence": 0.9933084053019009,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "research": 0.9933,
+        "planning": 0.0041,
+        "none": 0.0023,
+        "rendering": 0.0002,
+        "coding": 0,
+        "notes": 0
+      },
+      "eval": {
+        "promptTokens": 110,
+        "outputTokens": 1
+      },
+      "ms": 853
+    },
+    {
+      "i": 3,
+      "model": "huihui_ai/qwen3-abliterated:0.6b",
+      "expected": "planning",
+      "pass": false,
+      "decided": false,
+      "reason": "unsure (p=0.55 < 0.6)",
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "planning": 0.554,
+        "none": 0.4013,
+        "research": 0.0326,
+        "notes": 0.0113,
+        "rendering": 0.0004,
+        "coding": 0.0004
+      },
+      "eval": {
+        "promptTokens": 112,
+        "outputTokens": 1
+      },
+      "ms": 848
+    },
+    {
+      "i": 4,
+      "model": "huihui_ai/qwen3-abliterated:0.6b",
+      "expected": "notes",
+      "pass": false,
+      "decided": false,
+      "reason": "unsure (p=0.49 < 0.6)",
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "notes": 0.4863,
+        "planning": 0.3019,
+        "none": 0.1201,
+        "coding": 0.0886,
+        "research": 0.0024,
+        "rendering": 0.0007
+      },
+      "eval": {
+        "promptTokens": 110,
+        "outputTokens": 1
+      },
+      "ms": 855
+    },
+    {
+      "i": 5,
+      "model": "huihui_ai/qwen3-abliterated:0.6b",
+      "expected": "coding",
+      "pass": true,
+      "decided": true,
+      "id": "coding",
+      "confidence": 0.7968041136684813,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "coding": 0.7968,
+        "none": 0.1517,
+        "rendering": 0.0394,
+        "notes": 0.0097,
+        "research": 0.0012,
+        "planning": 0.0012
+      },
+      "eval": {
+        "promptTokens": 107,
+        "outputTokens": 1
+      },
+      "ms": 852
+    },
+    {
+      "i": 0,
+      "model": "huihui_ai/qwen3-abliterated:1.7b",
+      "expected": "coding",
+      "pass": true,
+      "decided": true,
+      "id": "coding",
+      "confidence": 0.6819252473290685,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "coding": 0.6819,
+        "none": 0.3181,
+        "rendering": 0,
+        "research": 0,
+        "planning": 0
+      },
+      "eval": {
+        "promptTokens": 109,
+        "outputTokens": 1
+      },
+      "ms": 859
+    },
+    {
+      "i": 1,
+      "model": "huihui_ai/qwen3-abliterated:1.7b",
+      "expected": "rendering",
+      "pass": true,
+      "decided": true,
+      "id": "rendering",
+      "confidence": 0.8914545386824396,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "rendering": 0.8915,
+        "none": 0.1085,
+        "research": 0,
+        "planning": 0,
+        "coding": 0,
+        "notes": 0
+      },
+      "eval": {
+        "promptTokens": 109,
+        "outputTokens": 1
+      },
+      "ms": 847
+    },
+    {
+      "i": 2,
+      "model": "huihui_ai/qwen3-abliterated:1.7b",
+      "expected": "research",
+      "pass": true,
+      "decided": true,
+      "id": "research",
+      "confidence": 0.9999999979584735,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "research": 1,
+        "none": 0,
+        "planning": 0,
+        "notes": 0,
+        "coding": 0
+      },
+      "eval": {
+        "promptTokens": 110,
+        "outputTokens": 1
+      },
+      "ms": 856
+    },
+    {
+      "i": 3,
+      "model": "huihui_ai/qwen3-abliterated:1.7b",
+      "expected": "planning",
+      "pass": false,
+      "decided": true,
+      "none": true,
+      "confidence": 0.998855512120527,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "none": 0.9989,
+        "planning": 0.0011,
+        "research": 0,
+        "notes": 0,
+        "coding": 0,
+        "rendering": 0
+      },
+      "eval": {
+        "promptTokens": 112,
+        "outputTokens": 1
+      },
+      "ms": 857
+    },
+    {
+      "i": 4,
+      "model": "huihui_ai/qwen3-abliterated:1.7b",
+      "expected": "notes",
+      "pass": false,
+      "decided": true,
+      "id": "planning",
+      "confidence": 0.9994681660190453,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "planning": 0.9995,
+        "none": 0.0005,
+        "notes": 0,
+        "research": 0,
+        "coding": 0,
+        "rendering": 0
+      },
+      "eval": {
+        "promptTokens": 110,
+        "outputTokens": 1
+      },
+      "ms": 857
+    },
+    {
+      "i": 5,
+      "model": "huihui_ai/qwen3-abliterated:1.7b",
+      "expected": "coding",
+      "pass": false,
+      "decided": true,
+      "none": true,
+      "confidence": 0.9999999963919819,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "none": 1,
+        "coding": 0
+      },
+      "eval": {
+        "promptTokens": 107,
+        "outputTokens": 1
+      },
+      "ms": 852
+    },
+    {
+      "i": 0,
+      "model": "huihui_ai/qwen3-abliterated:8b",
+      "expected": "coding",
+      "pass": true,
+      "decided": true,
+      "id": "coding",
+      "confidence": 0.9999999999985991,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "coding": 1,
+        "none": 0,
+        "rendering": 0,
+        "research": 0,
+        "planning": 0,
+        "notes": 0
+      },
+      "eval": {
+        "promptTokens": 109,
+        "outputTokens": 1
+      },
+      "ms": 1380
+    },
+    {
+      "i": 1,
+      "model": "huihui_ai/qwen3-abliterated:8b",
+      "expected": "rendering",
+      "pass": true,
+      "decided": true,
+      "id": "rendering",
+      "confidence": 0.9999716956044938,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "rendering": 1,
+        "planning": 0,
+        "none": 0,
+        "coding": 0,
+        "research": 0,
+        "notes": 0
+      },
+      "eval": {
+        "promptTokens": 109,
+        "outputTokens": 1
+      },
+      "ms": 872
+    },
+    {
+      "i": 2,
+      "model": "huihui_ai/qwen3-abliterated:8b",
+      "expected": "research",
+      "pass": true,
+      "decided": true,
+      "id": "research",
+      "confidence": 0.9999999988663928,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "research": 1,
+        "none": 0,
+        "planning": 0,
+        "rendering": 0,
+        "coding": 0,
+        "notes": 0
+      },
+      "eval": {
+        "promptTokens": 110,
+        "outputTokens": 1
+      },
+      "ms": 873
+    },
+    {
+      "i": 3,
+      "model": "huihui_ai/qwen3-abliterated:8b",
+      "expected": "planning",
+      "pass": true,
+      "decided": true,
+      "id": "planning",
+      "confidence": 0.9999992008025868,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "planning": 1,
+        "none": 0,
+        "research": 0,
+        "notes": 0,
+        "coding": 0,
+        "rendering": 0
+      },
+      "eval": {
+        "promptTokens": 112,
+        "outputTokens": 1
+      },
+      "ms": 873
+    },
+    {
+      "i": 4,
+      "model": "huihui_ai/qwen3-abliterated:8b",
+      "expected": "notes",
+      "pass": true,
+      "decided": true,
+      "id": "notes",
+      "confidence": 0.9999999980064767,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "notes": 1,
+        "none": 0,
+        "planning": 0,
+        "coding": 0,
+        "research": 0,
+        "rendering": 0
+      },
+      "eval": {
+        "promptTokens": 110,
+        "outputTokens": 1
+      },
+      "ms": 875
+    },
+    {
+      "i": 5,
+      "model": "huihui_ai/qwen3-abliterated:8b",
+      "expected": "coding",
+      "pass": true,
+      "decided": true,
+      "id": "coding",
+      "confidence": 0.9999966899903349,
+      "technique": "open-jev logprob verdict (ronininc-crm runner technique)",
+      "probabilities": {
+        "coding": 1,
+        "none": 0,
+        "planning": 0,
+        "notes": 0,
+        "rendering": 0,
+        "research": 0
+      },
+      "eval": {
+        "promptTokens": 107,
+        "outputTokens": 1
+      },
+      "ms": 872
+    }
+  ]
+}
