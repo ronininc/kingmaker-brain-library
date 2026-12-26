@@ -283,3 +283,9 @@ Submissions are scanned, then reviewed by the owner: see [CONTRIBUTING.md](CONTR
 
 Each model keeps its own licence: see [NOTICE.md](NOTICE.md). A model without a licence on its card is listed and
 measured here, but its weights are not republished.
+
+### Intended OpenJEV mesh handoff (not yet end-to-end qualified)
+
+Kingmaker dispatches each authorized job. Obliterated OpenJEV is intended to sit between completed stages: read the canonical job and result, preserve provenance and owner approval, translate the relevant context into the next brain's supported task format, and recommend the most effective **eligible** brain based on exact task-specific evidence, real hardware, runtime and availability. Hermes and OpenBot are specialty receivers. The receiving brain validates its handoff; the disposition and observed result return to the evidence register. Local brains and explicitly approved supported provider APIs are separate eligible lanes; a personal membership or advertised benchmark is not permission to automate that service.
+
+Solomon is the optional command-intake and business-governance layer, applying approved business rules before delivery through its display. Kingmaker's display presents the direct engine result with provenance. The display path never changes tool authorization, tenant boundaries, provider rules or safety. OpenJEV's existing load/decision proof does not yet establish general semantic handoff translation across every model.
