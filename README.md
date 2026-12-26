@@ -210,6 +210,9 @@ Ronin Inc charges when you want us to set things up and configure them for you.
 | `mradermacher/Qwen3.8-27B-i1-GGUF:i1-IQ4_XS` | stock | apache-2.0 | option | not yet | — |
 | `mradermacher/MiMo-V2.6-Distill-Qwen-9B-i1-GGUF:i1-Q4_K_M` | stock | mit | option | pointer only | — |
 | `mradermacher/Muse-Glimmer-30B-i1-GGUF:i1-IQ4_XS` | stock | apache-2.0 | option | not yet | — |
+| `muse-glimmer-1.5` (local Ollama, 30B) | stock | apache-2.0 | option | not yet | — |
+
+**Muse Glimmer 1.5:** [Meta model card](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B); [Ollama local tag](https://ollama.com/library/muse-glimmer-1.5). Publisher headline: 19 GB download, 32 GB Mac recommendation, up to 1M context. Actual context, memory and benchmark are unverified. No weights mirrored or downloaded; no automatic pick, no hosted version.
 | `bartowski/RecursiveSI_flint-GGUF:IQ4_XS` | stock | apache-2.0 | option | not yet | — |
 
 ## For bigger Macs (options, not measured here)
