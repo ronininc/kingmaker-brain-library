@@ -44,3 +44,7 @@ Both are byte-for-byte copies of the delivered reports; the JSON record above re
 - [Measured report](2026-12-25/glimmer-colosseum-report.md) · [machine-readable record](2026-12-25/glimmer-colosseum-report.json).
 - Exact local Apple MLX NVFP4 model: 6/10 coding, 5/5 small agentic tasks (including 52,686 evaluated prompt tokens), 3 full defensive answers and one truncated partial. The official local Claude launch smoke passed. Native Metal inference is not comparable to the earlier CPU-VM-only runs; code execution was isolated in an offline ARM64 guest. Separate raw evidence is preserved privately.
 - Ollama resident runner reported 262,144 context despite requested 32,768/65,536 options. No 1M-context or full-precision enterprise equivalence claim. No changes to model picks or live routing.
+
+## December 26 — Studio benchmark receipt register
+
+- [Sanitized attempt-level evidence](2026-12-26/README.md): 2,381 indexed attempts, 1,177 rubric passes, 1,194 failures and 10 unverified; 56 diagnostic preflights separately accounted for. Each result retains its original scope and digest; no production or model-selection claim.
