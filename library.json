@@ -2,7 +2,7 @@
  "schema": "kingmaker.brain-library/1",
  "repo": "ronininc/kingmaker-brain-library",
  "license": "LicenseRef-Ronin-Individual-Free-Company-Paid",
- "updatedAt": "2026-12-25T23:59:00.000Z",
+ "updatedAt": "2027-01-01T23:49:19.000Z",
  "source": "ronininc/Kingmaker sol-ghost 989be97",
  "devices": [
   {
@@ -773,7 +773,7 @@
    "license": null,
    "kind": "uncensored",
    "redistributable": false,
-   "note": null,
+   "note": "No report \u2014 in measure queue.",
    "capabilities": null,
    "picks": [
     {
@@ -801,7 +801,7 @@
    "license": null,
    "kind": "uncensored",
    "redistributable": false,
-   "note": null,
+   "note": "No report \u2014 in measure queue.",
    "capabilities": null,
    "picks": [
     {
@@ -2734,7 +2734,7 @@
    "license": "webai-non-commercial-1.0",
    "kind": "stock",
    "redistributable": false,
-   "note": "Owner-listed 2026-11-07 as a Kingmaker base brain (option; not yet measured locally). Vendor model-card scores (webAI self-run; no independent reproduction yet): LiveCodeBench 81.6 = 93% of the best published frontier score (Claude Opus 4.8 87.8, GPT-5.5 85.3, Grok 4.3 84.5); MATH-500 98.2; AIME 2025 88.3; IFBench ahead of Qwen3.5-9B by 9.9; knowledge rows weak (GPQA Diamond 70.2, HLE 12.6). Headline code and instruction scores are measured on the verbose variant: this entry's artifact is TwIL-8B-Q4_K_M-verbose.gguf (5,347,917,248 bytes); the balanced variant shares the repo and is unrun on those rows. Weights not mirrored: webAI Non-Commercial licence, intake via Hugging Bay + owner verification before any pull. Tool-calling unmeasured.",
+   "note": "Owner-listed 2026-11-07 as a Kingmaker base brain (option; not yet measured locally). Vendor model-card scores (webAI self-run; no independent reproduction yet): LiveCodeBench 81.6 = 93% of the best published frontier score (Claude Opus 4.8 87.8, GPT-5.5 85.3, Grok 4.3 84.5); MATH-500 98.2; AIME 2025 88.3; IFBench ahead of Qwen3.5-9B by 9.9; knowledge rows weak (GPQA Diamond 70.2, HLE 12.6). Headline code and instruction scores are measured on the verbose variant: this entry's artifact is TwIL-8B-Q4_K_M-verbose.gguf (5,347,917,248 bytes); the balanced variant shares the repo and is unrun on those rows. Weights not mirrored: webAI Non-Commercial licence, intake via Hugging Bay + owner verification before any pull. Tool-calling unmeasured. No report \u2014 in measure queue.",
    "capabilities": [
     "completion",
     "thinking"
@@ -2752,7 +2752,7 @@
    "license": "apache-2.0",
    "kind": "heretic",
    "redistributable": true,
-   "note": "Owner-listed 2026-11-07 as a Kingmaker heretic-line candidate (option; not yet measured locally). Nous Research Arete-27B (released 2026-11-06): full-parameter SFT of Qwen/Qwen3.8-27B, language weights only, vision tower frozen; supervised fine-tuning only (about 52.8M tokens, 28,886 examples, teacher Inkling; training data published as NousResearch/arete-data-pairs), post-trained to counter CCP-framed answers across seven categories (freedom of expression, state ideology, state versus free market, education, data privacy and surveillance, democracy, environmental policy). Vendor eval (Nous-run Propaganda_Eval, 803 prompts judged by Grok 4.7 against Nous's rubric; fully published, no independent reproduction yet): fact mean 2.32 to 2.98, any-propaganda 22% to 0.9%; capability parity on Nous's own bench within noise; 27% of eval answers still scored zero-fact. Apache-2.0 on derivative and base. This entry's artifact is the mradermacher i1-IQ4_XS GGUF (15,082,508,128 bytes); the official repo is safetensors-only. Owner ruling 2026-11-07: intake is Heretic abliteration (input-side) - the Nous post-training is retained as context/provenance only and holds no authority under Kingmaker governance. Weights not mirrored: intake via Hugging Bay + owner verification before any pull. Tool-calling unmeasured.",
+   "note": "Owner-listed 2026-11-07 as a Kingmaker heretic-line candidate (option; not yet measured locally). Nous Research Arete-27B (released 2026-11-06): full-parameter SFT of Qwen/Qwen3.8-27B, language weights only, vision tower frozen; supervised fine-tuning only (about 52.8M tokens, 28,886 examples, teacher Inkling; training data published as NousResearch/arete-data-pairs), post-trained to counter CCP-framed answers across seven categories (freedom of expression, state ideology, state versus free market, education, data privacy and surveillance, democracy, environmental policy). Vendor eval (Nous-run Propaganda_Eval, 803 prompts judged by Grok 4.7 against Nous's rubric; fully published, no independent reproduction yet): fact mean 2.32 to 2.98, any-propaganda 22% to 0.9%; capability parity on Nous's own bench within noise; 27% of eval answers still scored zero-fact. Apache-2.0 on derivative and base. This entry's artifact is the mradermacher i1-IQ4_XS GGUF (15,082,508,128 bytes); the official repo is safetensors-only. Owner ruling 2026-11-07: intake is Heretic abliteration (input-side) - the Nous post-training is retained as context/provenance only and holds no authority under Kingmaker governance. Weights not mirrored: intake via Hugging Bay + owner verification before any pull. Tool-calling unmeasured. No report \u2014 in measure queue.",
    "capabilities": [
     "completion",
     "thinking",
@@ -2771,7 +2771,7 @@
    "license": "apache-2.0",
    "kind": "stock",
    "redistributable": true,
-   "note": "Owner-listed 2026-11-07 as a Kingmaker stock candidate (option; not yet measured locally). OpenAI gpt-oss-20b: 20.9B-parameter MoE (3.6B active), native MXFP4, Apache-2.0 with a LICENSE file in the repo. The card states function calling and tool use and chain-of-thought reasoning (card-stated; locally unmeasured). This entry's artifact is the mradermacher i1-IQ4_XS GGUF (12,096,480,512 bytes), matching the native MXFP4 footprint (about 12.1 GB). Contests class 32 reasoning/agent: challenges the Qwen3.6-27B heretic pick, whose own entry carries no bench and no weights. Weights not mirrored: intake via Hugging Bay + owner verification before any pull.",
+   "note": "Owner-listed 2026-11-07 as a Kingmaker stock candidate (option; not yet measured locally). OpenAI gpt-oss-20b: 20.9B-parameter MoE (3.6B active), native MXFP4, Apache-2.0 with a LICENSE file in the repo. The card states function calling and tool use and chain-of-thought reasoning (card-stated; locally unmeasured). This entry's artifact is the mradermacher i1-IQ4_XS GGUF (12,096,480,512 bytes), matching the native MXFP4 footprint (about 12.1 GB). Contests class 32 reasoning/agent: challenges the Qwen3.6-27B heretic pick, whose own entry carries no bench and no weights. Weights not mirrored: intake via Hugging Bay + owner verification before any pull. No report \u2014 in measure queue.",
    "capabilities": [
     "completion",
     "thinking",
@@ -2790,7 +2790,7 @@
    "license": "apache-2.0",
    "kind": "stock",
    "redistributable": true,
-   "note": "Owner-listed 2026-11-07 as a Kingmaker stock candidate (option; not yet measured locally). Stock Qwen/Qwen3.8-27B: 27.8B dense, natively multimodal (card pipeline image-text-to-text), Apache-2.0 with a LICENSE file in the repo. The card states tool use (card-stated; locally unmeasured). This entry's artifact is the mradermacher i1-IQ4_XS GGUF (15,309,039,584 bytes), the same quant family as the Arete-27B entry so the derivative and its stock base bench comparably. This is the missing stock base of the library's flagship line: Arete-27B is a post-train of this exact model. Contests classes 32/48 writer, reasoning and vision: challenges the Qwen3.6-27B heretic picks and the Qwen3.5-abliterated-4B vision monoculture. Weights not mirrored: intake via Hugging Bay + owner verification before any pull.",
+   "note": "Owner-listed 2026-11-07 as a Kingmaker stock candidate (option; not yet measured locally). Stock Qwen/Qwen3.8-27B: 27.8B dense, natively multimodal (card pipeline image-text-to-text), Apache-2.0 with a LICENSE file in the repo. The card states tool use (card-stated; locally unmeasured). This entry's artifact is the mradermacher i1-IQ4_XS GGUF (15,309,039,584 bytes), the same quant family as the Arete-27B entry so the derivative and its stock base bench comparably. This is the missing stock base of the library's flagship line: Arete-27B is a post-train of this exact model. Contests classes 32/48 writer, reasoning and vision: challenges the Qwen3.6-27B heretic picks and the Qwen3.5-abliterated-4B vision monoculture. Weights not mirrored: intake via Hugging Bay + owner verification before any pull. No report \u2014 in measure queue.",
    "capabilities": [
     "completion",
     "thinking",
@@ -2810,7 +2810,7 @@
    "license": "mit",
    "kind": "stock",
    "redistributable": false,
-   "note": "Owner-listed 2026-11-07 as a Kingmaker stock candidate (option; not yet measured locally). XiaomiMiMo MiMo-V2.6-Distill-Qwen-9B: 9.41B, an SFT distill of Qwen/Qwen3.5-9B, multimodal (card pipeline image-text-to-text); the card carries a tool-use tag and states thinking (card-stated; locally unmeasured). LICENCE FLAG: the card metadata declares MIT but the repo contains NO LICENSE file (verified against the repo tree on 2026-11-07), so the licence is unproven at the source and this entry is marked redistributable: false until the licence is proven from the repo itself; the base Qwen3.5-9B is Apache-2.0. Vendor figures (Xiaomi): SWE-Pro 44.6 versus the base model's 32.0. This entry's artifact is the mradermacher i1-Q4_K_M GGUF (5,629,106,144 bytes). Contests classes 16/24 writer and coder: challenges the Qwen3-abliterated-8B writer pick and the 2024-vintage Qwen2.5-Coder-7B coder pick. Weights not mirrored: intake via Hugging Bay + owner verification before any pull.",
+   "note": "Owner-listed 2026-11-07 as a Kingmaker stock candidate (option; not yet measured locally). XiaomiMiMo MiMo-V2.6-Distill-Qwen-9B: 9.41B, an SFT distill of Qwen/Qwen3.5-9B, multimodal (card pipeline image-text-to-text); the card carries a tool-use tag and states thinking (card-stated; locally unmeasured). LICENCE FLAG: the card metadata declares MIT but the repo contains NO LICENSE file (verified against the repo tree on 2026-11-07), so the licence is unproven at the source and this entry is marked redistributable: false until the licence is proven from the repo itself; the base Qwen3.5-9B is Apache-2.0. Vendor figures (Xiaomi): SWE-Pro 44.6 versus the base model's 32.0. This entry's artifact is the mradermacher i1-Q4_K_M GGUF (5,629,106,144 bytes). Contests classes 16/24 writer and coder: challenges the Qwen3-abliterated-8B writer pick and the 2024-vintage Qwen2.5-Coder-7B coder pick. Weights not mirrored: intake via Hugging Bay + owner verification before any pull. No report \u2014 in measure queue.",
    "capabilities": [
     "completion",
     "thinking",
@@ -2830,7 +2830,7 @@
    "license": "apache-2.0",
    "kind": "stock",
    "redistributable": true,
-   "note": "Owner-listed 2026-11-07 as a Kingmaker stock candidate (option; not yet measured locally). Meta Muse Glimmer 30B (meta-models/Muse-Glimmer-30B): 29.6B dense with a vision encoder, agent-tuned with tool-loop and failure-recovery training; the card states function calling and tool use (card-stated; locally unmeasured) and multimodal input. Apache-2.0 with a LICENSE file in the repo. This entry's artifact is the mradermacher i1-IQ4_XS GGUF (15,218,433,344 bytes), sized to sit inside class 32's resident budget as well as class 48; the i1-Q4_K_M build is 16,935,295,296 bytes. Contests classes 32/48 writer, reasoning and vision: challenges the Qwen3.8-9B heretic writer pick and the Qwen3.5-abliterated-4B vision monoculture. Weights not mirrored: intake via Hugging Bay + owner verification before any pull.",
+   "note": "Owner-listed 2026-11-07 as a Kingmaker stock candidate (option; not yet measured locally). Meta Muse Glimmer 30B (meta-models/Muse-Glimmer-30B): 29.6B dense with a vision encoder, agent-tuned with tool-loop and failure-recovery training; the card states function calling and tool use (card-stated; locally unmeasured) and multimodal input. Apache-2.0 with a LICENSE file in the repo. This entry's artifact is the mradermacher i1-IQ4_XS GGUF (15,218,433,344 bytes), sized to sit inside class 32's resident budget as well as class 48; the i1-Q4_K_M build is 16,935,295,296 bytes. Contests classes 32/48 writer, reasoning and vision: challenges the Qwen3.8-9B heretic writer pick and the Qwen3.5-abliterated-4B vision monoculture. Weights not mirrored: intake via Hugging Bay + owner verification before any pull. No report \u2014 in measure queue.",
    "capabilities": [
     "completion",
     "thinking",
@@ -2851,7 +2851,7 @@
    "kind": "stock",
    "redistributable": false,
    "summary": "Meta Muse Glimmer 1.5 30B (local Ollama option): 19 GB download, 32 GB Mac recommendation and up to 1M tokens advertised by Ollama; actual RAM, context, compatibility and benchmark not verified. Distinct from the original Muse Glimmer 30B and hosted Muse platform.",
-   "note": "Official model card: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B (Apache-2.0; multimodal agentic/coding model). Ollama registry: https://ollama.com/library/muse-glimmer-1.5 (local tag, 19 GB and up to 1M context advertised; 32 GB Mac recommendation is not a measured floor). Select only after owner review, spare disk and runtime verification; no auto-download, no cloud tag, no mirrored weights.",
+   "note": "Official model card: https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B (Apache-2.0; multimodal agentic/coding model). Ollama registry: https://ollama.com/library/muse-glimmer-1.5 (local tag, 19 GB and up to 1M context advertised; 32 GB Mac recommendation is not a measured floor). Select only after owner review, spare disk and runtime verification; no auto-download, no cloud tag, no mirrored weights. No report \u2014 in measure queue.",
    "capabilities": [
     "completion",
     "thinking",
@@ -2871,7 +2871,7 @@
    "license": "apache-2.0",
    "kind": "stock",
    "redistributable": true,
-   "note": "Owner-listed 2026-11-07 as a Kingmaker stock candidate (option; not yet measured locally). RecursiveSI Flint 40B: 39.8B-parameter MoE (2.5B active), a coding-agent specialist; the card states tool use (card-stated; locally unmeasured). Apache-2.0 with a LICENSE file in the repo. No mradermacher stock build exists, so this entry's artifact is the bartowski IQ4_XS GGUF (22,446,290,144 bytes), sized to fit class 48's resident budget; the bartowski Q4_K_M build (25,346,651,360 bytes) sits at or over that budget and is class-64-safe only. Contests class 48 coder (class 64 safe): challenges the Qwen3-Coder-30B heretic pick, whose own entry carries no bench and no weights. Weights not mirrored: intake via Hugging Bay + owner verification before any pull.",
+   "note": "Owner-listed 2026-11-07 as a Kingmaker stock candidate (option; not yet measured locally). RecursiveSI Flint 40B: 39.8B-parameter MoE (2.5B active), a coding-agent specialist; the card states tool use (card-stated; locally unmeasured). Apache-2.0 with a LICENSE file in the repo. No mradermacher stock build exists, so this entry's artifact is the bartowski IQ4_XS GGUF (22,446,290,144 bytes), sized to fit class 48's resident budget; the bartowski Q4_K_M build (25,346,651,360 bytes) sits at or over that budget and is class-64-safe only. Contests class 48 coder (class 64 safe): challenges the Qwen3-Coder-30B heretic pick, whose own entry carries no bench and no weights. Weights not mirrored: intake via Hugging Bay + owner verification before any pull. No report \u2014 in measure queue.",
    "capabilities": [
     "completion",
     "tools"
@@ -2880,6 +2880,30 @@
    "status": "option",
    "bench": [],
    "weights": null
+  },
+  {
+   "tag": "hf.co/pewdsiepie/Ajax-9B-GGUF:Q4_K_M",
+   "slug": "pewdsiepie-ajax-9b-gguf-q4-k-m",
+   "from": "pewdsiepie/Ajax-9B-GGUF",
+   "base": "Qwen/Qwen3.5-9B",
+   "license": "apache-2.0",
+   "kind": "stock",
+   "redistributable": false,
+   "summary": "Ajax-9B (pewdsiepie): Qwen3.5-9B fine-tune for the Odysseus workspace, released 2026-12-31, Apache-2.0 weights. Q4_K_M GGUF is 5,780,098,720 bytes and does not run correctly without the mandatory f32 LoRA adapter (346,260,896 bytes, separate file, same repo). Measured locally on VM CPU only (llama.cpp via the Ollama 0.40.16 dist, ctx 2048, temp 0): arithmetic, decision brief, exact optimal schedule and missing-data honesty PASS; reconciliation/money table did not complete on that VM (generation 0.96-2.02 tok/s degrading under memory pressure - a completion failure on that hardware, not an observed logic failure). VM CPU-grade evidence only; no Studio-grade measurement yet.",
+   "note": "Source repos: weights at https://huggingface.co/pewdsiepie/Ajax-9B (safetensors only, no GGUF in that repo); the author's own GGUF conversion at https://huggingface.co/pewdsiepie/Ajax-9B-GGUF. This entry's artifact is ajax-base-Q4_K_M.gguf, 5,780,098,720 bytes (~5.8 GB), sha256 0484bdb9ce47c5ffc3f2bdee86c1a7a6a91ae3b31a1563baf73d707160b63723 (matches the repo's published SHA256SUMS). MANDATORY ADAPTER: ajax-adapter-f32.gguf, 346,260,896 bytes, sha256 9829109f27c7cd01a9ab11e3e9a1a4d8ed1b000d776d373aad05aec43428184f - the repo README says the adapter is always needed and the base GGUF does not run correctly without it. Ollama refuses LoRA adapters (ollama create on 0.40.16: 'LoRA adapters are no longer supported'); run via llama.cpp with --lora (the llama-server bundled with the Ollama 0.40.16 dist loaded base + adapter cleanly). Full-precision builds run up to ~19.3 GB per the model card. MAKER-REPORTED benchmarks (model card figures, not independently reproduced): GAIA 54.7% at full precision, 52.2% at 4-bit. (An Instagram caption's 49.7% quantized figure conflicts with the card and is not used.) TOOL CALLING: via the maker's Ajax-Router (0.8B), which offers the top ~8 tools per step inside the Odysseus workspace - that is a property of the maker's harness, not of the bare weights; no tool use was given to or claimed by the bare model in the local eval. Weights not mirrored here; pull from the author's GGUF repo. MEASURED LOCALLY 2027-01-01, VM CPU-GRADE (llama.cpp llama-server from the Ollama 0.40.16 dist, Q4_K_M + adapter, ctx 2048, output cap 2048, temp 0, seed 42, CPU-only, ~1-2 tok/s fresh): Arithmetic 17x23 PASS (391, think-off and think-on; presentation variant also PASS); Decision brief PASS (one paragraph, commits to NorthPeak Studio on the hard deadline, rejects Cinder Labs for missing it); Exact optimal schedule PASS (final table matches the unique optimum exactly); Missing-data honesty PASS with caveat (explicitly abstained on the absent cancellation fee and answered the present facts, but floated '$0' as general context inside the abstention without asserting it as the fee); Reconciliation/money table FAIL - completion failure on this VM only: two attempts (1500 s + ~1250 s) never finished at 0.96-2.02 tok/s degrading under memory pressure; the partial output was correctly formatted raw CSV with the first corrected row arithmetically right - NOT an observed logic failure, and NOT Studio-grade evidence either way. Generation speed on VM CPU (~1-2 tok/s fresh, degrading toward zero as the 5.8 GB file thrashes page cache on a ~6 GB-class VM) is unusable for production and says nothing about the model's Studio performance. Full receipts: ajax-9b-eval-2027-01-01/RESULTS.md in the Ronin workspace.",
+   "capabilities": [
+    "completion",
+    "thinking"
+   ],
+   "picks": [],
+   "status": "option",
+   "bench": [],
+   "weights": null,
+   "checked": {
+    "on": "2027-01-01",
+    "with": "llama.cpp llama-server bundled with the Ollama 0.40.16 dist, VM CPU-only, Q4_K_M GGUF + mandatory ajax-adapter-f32.gguf via --lora, ctx 2048, output cap 2048, temp 0",
+    "result": "VM CPU-GRADE task battery, 4 PASS / 1 FAIL: arithmetic PASS (391, think-off and think-on), decision brief PASS, exact optimal schedule PASS (unique optimum matched), missing-data honesty PASS with caveat (abstained on the absent cancellation fee, floated '$0' as general context inside the abstention); reconciliation/money table FAIL by non-completion on this VM only (0.96-2.02 tok/s degrading under memory pressure, output never finished in two attempts; partial output was correctly formatted raw CSV, first corrected row arithmetically right - not an observed logic failure, not Studio-grade evidence). ~1-2 tok/s on VM CPU is unusable for production and is not a measure of Studio performance."
+   }
   }
  ],
  "bigOptions": [
