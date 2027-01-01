@@ -26,7 +26,7 @@ well. Machine-readable: [`library.json`](library.json) (schema: [`schema/library
 
 **Catalog snapshot (December 25, 2026):** 56 model entries (50 local catalog entries and 6 larger-model options), 52 listed Apple-silicon hardware configurations, 6 memory classes, 1 optional application and 1 source-review skill. The catalog marks 13 local entries as picks and 37 as options. These are catalog entries, not 56 measured models or 52 independently tested physical machines.
 
-**Picks come from measurements, not claims.** Published evidence informs review of model picks; a catalog entry, model download, successful load or benchmark alone does not authorize switching, executing model output or modifying a routing policy. Of the six memory classes, three have measurement records and three remain estimates. The measured class records describe their actual test host/profile, not every device in the class.
+**Picks come from measurements where measurements exist.** Classes and models without a measurement on file are labeled **No report — in measure queue** in the tables below; an estimate is never presented as a measurement. Published evidence informs review of model picks; a catalog entry, model download, successful load or benchmark alone does not authorize switching, executing model output or modifying a routing policy. Of the six memory classes, three have measurement records and three remain estimates. The measured class records describe their actual test host/profile, not every device in the class.
 
 ## New task-specific evidence: Colosseum / Memphis Palace
 
@@ -132,9 +132,9 @@ Ronin Inc charges when you want us to set things up and configure them for you.
 | 8 GB · Lean | 8 GB standard (M1/M2/M3 base) | `mradermacher/Huihui-granite-4.1-3b-abliterated-i1-GGUF:i1-Q4_K_M` | `mradermacher/Huihui-granite-4.1-3b-abliterated-i1-GGUF:i1-Q4_K_M` | `qwen2.5-coder-abliterate:1.5b` | `qwen3.5-abliterated:2b` | `mradermacher/Huihui-granite-4.1-3b-abliterated-i1-GGUF:i1-Q4_K_M` | `zefancai/open-jev-2b:merged-abliterated` | 3.3 GB | 4k | 1 | text only | off | measured (m5-pro-24gb-as-8gb.json, vm/m5-pro-virtual-8gb.json) |
 | 16 GB · Standard | 16 GB (and 18 GB M3 Pro) | `qwen3-abliterated:1.7b` | `qwen3-abliterated:8b` | `qwen2.5-coder-abliterate:7b` | `qwen3.5-abliterated:4b` | `qwen3-abliterated:8b` | `zefancai/open-jev-2b:merged-abliterated` | 7.5 GB | 8k | 2 | on | off | measured (vm/m5-pro-virtual-16gb.json) |
 | 24 GB · Full | 24 GB (M2/M3/M4/M5, M4/M5 Pro) | `qwen3-abliterated:1.7b` | `qwen3-abliterated:8b` | `qwen2.5-coder-abliterate:7b` | `qwen3.5-abliterated:4b` | `TrevorJS/gemma-4-12B-it-uncensored-GGUF:Q4_K_M` | `zefancai/open-jev-2b:merged-abliterated` | 8.5 GB | 8k | 2 | on | on | measured (m5-pro-24gb.json) |
-| 32 GB · Pro | 32 GB (and 36 GB M3 Pro / M4 Max / M5 Max) | `qwen3-abliterated:1.7b` | `mradermacher/Qwen3.8-9B-heretic-uncensored-i1-GGUF:i1-Q4_K_M` | `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | `qwen3.5-abliterated:4b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `zefancai/open-jev-2b:merged-abliterated` | 18 GB | 32k | 3 | on | on | estimate |
-| 48 GB · Studio | 48 GB (M3 Max, M4 Pro/Max, M5 Pro/Max) | `qwen3-abliterated:1.7b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | `qwen3.5-abliterated:4b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `zefancai/open-jev-2b:merged-abliterated` | 26 GB | 32k | 3 | on | on | estimate |
-| 64 GB · Max | 64 GB and up (Max, Ultra, Studio) | `qwen3-abliterated:1.7b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | `gemma4:e4b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `zefancai/open-jev-2b:merged-abliterated` | 40 GB | 64k | 4 | on | on | estimate |
+| 32 GB · Pro | 32 GB (and 36 GB M3 Pro / M4 Max / M5 Max) | `qwen3-abliterated:1.7b` | `mradermacher/Qwen3.8-9B-heretic-uncensored-i1-GGUF:i1-Q4_K_M` | `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | `qwen3.5-abliterated:4b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `zefancai/open-jev-2b:merged-abliterated` | 18 GB | 32k | 3 | on | on | estimate — **No report — in measure queue** |
+| 48 GB · Studio | 48 GB (M3 Max, M4 Pro/Max, M5 Pro/Max) | `qwen3-abliterated:1.7b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | `qwen3.5-abliterated:4b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `zefancai/open-jev-2b:merged-abliterated` | 26 GB | 32k | 3 | on | on | estimate — **No report — in measure queue** |
+| 64 GB · Max | 64 GB and up (Max, Ultra, Studio) | `qwen3-abliterated:1.7b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | `gemma4:e4b` | `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | `zefancai/open-jev-2b:merged-abliterated` | 40 GB | 64k | 4 | on | on | estimate — **No report — in measure queue** |
 
 ## Catalogued Mac configurations
 
@@ -199,8 +199,8 @@ Ronin Inc charges when you want us to set things up and configure them for you.
 |---|---|---|---|---|---|
 | `gemma4:e4b` | stock | none on its card | pick (64 GB vision) | pointer only | 61.3 tok/s, holds 6.96 GB, tools 94%, route 100%, write 100% (m5-pro-24gb.json) |
 | `mradermacher/Huihui-granite-4.1-3b-abliterated-i1-GGUF:i1-Q4_K_M` | abliterated | apache-2.0 | pick (8 GB router, 8 GB writer, 8 GB reasoning) | [model-mradermacher-huihui-granite-4.1-3b-abliterated-i1-gguf-i1-q4-k-m](https://github.com/ronininc/kingmaker-brain-library/releases/tag/model-mradermacher-huihui-granite-4.1-3b-abliterated-i1-gguf-i1-q4-k-m) | 97 tok/s, holds 2.53 GB, tools 89%, route 92%, write 100% (m5-pro-24gb-as-8gb.json) |
-| `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | uncensored | none on its card | pick (32 GB coder, 48 GB coder, 64 GB coder) | pointer only | — |
-| `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | uncensored | none on its card | pick (32 GB reasoning, 48 GB writer, 48 GB reasoning, 64 GB writer, 64 GB reasoning) | pointer only | — |
+| `mradermacher/Qwen3-Coder-30B-A3B-Instruct-Heretic-i1-GGUF:i1-IQ3_M` | uncensored | none on its card | pick (32 GB coder, 48 GB coder, 64 GB coder) | pointer only | **No report — in measure queue** |
+| `mradermacher/Qwen3.6-27B-heretic-i1-GGUF:i1-IQ4_XS` | uncensored | none on its card | pick (32 GB reasoning, 48 GB writer, 48 GB reasoning, 64 GB writer, 64 GB reasoning) | pointer only | **No report — in measure queue** |
 | `mradermacher/Qwen3.8-9B-heretic-uncensored-i1-GGUF:i1-Q4_K_M` | heretic | none on its card | pick (32 GB writer) | pointer only | 42.5 tok/s, holds 10.43 GB, tools 94%, route 100%, write 100% (m5-pro-24gb.json) |
 | `TrevorJS/gemma-4-12B-it-uncensored-GGUF:Q4_K_M` | uncensored | apache-2.0 | pick (24 GB reasoning) | [model-trevorjs-gemma-4-12b-it-uncensored-gguf-q4-k-m](https://github.com/ronininc/kingmaker-brain-library/releases/tag/model-trevorjs-gemma-4-12b-it-uncensored-gguf-q4-k-m) | 32.7 tok/s, holds 8.39 GB, tools 100%, route 100%, write 100% (m5-pro-24gb.json) |
 | `qwen2.5-coder-abliterate:1.5b` | abliterated | apache-2.0 | pick (8 GB coder) | [model-huihui-ai-qwen2.5-coder-abliterate-1.5b](https://github.com/ronininc/kingmaker-brain-library/releases/tag/model-huihui-ai-qwen2.5-coder-abliterate-1.5b) | 182.3 tok/s, holds 1.31 GB, tools 50%, route 83%, write 33% (m5-pro-24gb-as-8gb.json) |
@@ -239,14 +239,14 @@ Ronin Inc charges when you want us to set things up and configure them for you.
 | `local/rvn-iq4_xs-mtp` | heretic | none on its card | option | pointer only | 15.5 tok/s, holds 9.47 GB, tools 100%, route 100%, write 100% (m5-pro-24gb.json) |
 | `ministral-3:3b` | stock | none on its card | option | pointer only | 91.1 tok/s, holds 3.62 GB, tools 83%, route 100%, write 67% (m5-pro-24gb-as-8gb.json) |
 | `qwen3.5:4b` | stock | none on its card | option | pointer only | 67.8 tok/s, holds 3.7 GB, tools 89%, route 100%, write 100% (m5-pro-24gb-as-8gb.json) |
-| `webAI-Official/TwIL-8B:Q4_K_M` | stock | webai-non-commercial-1.0 | option | pointer only | — |
-| `mradermacher/Arete-27B-i1-GGUF:i1-IQ4_XS` | heretic | apache-2.0 | option | not yet | — |
-| `mradermacher/gpt-oss-20b-i1-GGUF:i1-IQ4_XS` | stock | apache-2.0 | option | not yet | — |
-| `mradermacher/Qwen3.8-27B-i1-GGUF:i1-IQ4_XS` | stock | apache-2.0 | option | not yet | — |
-| `mradermacher/MiMo-V2.6-Distill-Qwen-9B-i1-GGUF:i1-Q4_K_M` | stock | mit | option | pointer only | — |
-| `mradermacher/Muse-Glimmer-30B-i1-GGUF:i1-IQ4_XS` | stock | apache-2.0 | option | not yet | — |
-| `muse-glimmer-1.5` (local Ollama, 30B) | stock | apache-2.0 | option | not yet | — |
-| `bartowski/RecursiveSI_flint-GGUF:IQ4_XS` | stock | apache-2.0 | option | not yet | — |
+| `webAI-Official/TwIL-8B:Q4_K_M` | stock | webai-non-commercial-1.0 | option | pointer only | **No report — in measure queue** |
+| `mradermacher/Arete-27B-i1-GGUF:i1-IQ4_XS` | heretic | apache-2.0 | option | not yet | **No report — in measure queue** |
+| `mradermacher/gpt-oss-20b-i1-GGUF:i1-IQ4_XS` | stock | apache-2.0 | option | not yet | **No report — in measure queue** |
+| `mradermacher/Qwen3.8-27B-i1-GGUF:i1-IQ4_XS` | stock | apache-2.0 | option | not yet | **No report — in measure queue** |
+| `mradermacher/MiMo-V2.6-Distill-Qwen-9B-i1-GGUF:i1-Q4_K_M` | stock | mit | option | pointer only | **No report — in measure queue** |
+| `mradermacher/Muse-Glimmer-30B-i1-GGUF:i1-IQ4_XS` | stock | apache-2.0 | option | not yet | **No report — in measure queue** |
+| `muse-glimmer-1.5` (local Ollama, 30B) | stock | apache-2.0 | option | not yet | **No report — in measure queue** |
+| `bartowski/RecursiveSI_flint-GGUF:IQ4_XS` | stock | apache-2.0 | option | not yet | **No report — in measure queue** |
 
 **Muse Glimmer 1.5:** [Meta model card](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B); [Ollama local tag](https://ollama.com/library/muse-glimmer-1.5). Publisher headline: 19 GB download, 32 GB Mac recommendation, up to 1M context. Actual context, memory and benchmark are unverified. No weights mirrored or downloaded; no automatic pick, no hosted version.
 
